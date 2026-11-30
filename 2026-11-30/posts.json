@@ -1,0 +1,299 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 448121924,
+  "uuid": "6975159385791548029",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=6975159385791548029",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-11-30T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 448121940,
+  "uuid": "1798511333598184903",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=1798511333598184903",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/cover.jpg",
+   "text": "Spagna a destra: vince il Partito popolare, Sánchez lascia la guida del Psoe. Poi Pnrr, Russia, Trump e Israele: le 5 notizie di oggi in mezzo minuto.\n\n#mezzominuto #notizie #politica #spagna #pnrr #israele #ucraina",
+   "publicationDate": {
+    "dateTime": "2026-11-30T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Spagna, Pnrr e Russia: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 448122040,
+  "uuid": "-7010458747956672190",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-7010458747956672190",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di oggi in 7 immagini: voto in Spagna, ultima rata del Pnrr, Lavrov sui negoziati, Trump e l’Iran, governo in Israele. Quale ti interessa di più?\n\n#mezzominuto #notizie #politica #spagna #pnrr #israele #ucraina",
+   "publicationDate": {
+    "dateTime": "2026-11-30T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Spagna, Pnrr e Russia: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 448122497,
+  "uuid": "-5079721317412747580",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-5079721317412747580",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/cover.jpg",
+   "text": "Spagna: vince il Partito popolare, con Vox ha la maggioranza assoluta; Sánchez si dimette da segretario del Psoe.\n\nLe notizie di oggi in 30 secondi:\n1. Spagna a destra, Sánchez lascia il Psoe (fonti: ANSA, Il Messaggero, Il Fatto Quotidiano)\n2. Pnrr, via libera preliminare Ue all’ultima rata da 28,4 miliardi (fonti: Sky TG24, Reuters, ANSA)\n3. Lavrov: nessuna sospensione delle operazioni militari durante i negoziati (fonti: Xinhua, Türkiye Today)\n4. Trump ad Axios: Israele eviti nuovi attacchi all’Iran finché non avrà un governo stabile (fonti: Agenzia Nova, Arab News)\n5. Israele, Eisenkot tratta con gli ultraortodossi per il governo (fonti: ANSA, Il Sole 24 Ore)\n\n📷 Foto e video: Pexels\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-11-30T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Spagna, Pnrr e Russia: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "Spagna",
+     "Pnrr",
+     "Sánchez",
+     "Israele",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 448122539,
+  "uuid": "882423917093995401",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=882423917093995401",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/cover.jpg",
+   "text": "⏱️ Le 5 notizie di lunedì 30 novembre in mezzo minuto.\n\n1. Spagna: vince il Partito popolare, con Vox ha la maggioranza assoluta. Sánchez si dimette da segretario del Psoe\n2. Pnrr: via libera preliminare della Commissione Ue all’ultima rata da 28,4 miliardi\n3. Lavrov: nessuna sospensione delle operazioni militari durante i negoziati sull’Ucraina\n4. Trump ad Axios: Israele eviti nuovi attacchi all’Iran finché non avrà un governo stabile\n5. Israele: Eisenkot tratta con i partiti ultraortodossi per formare il governo\n\nSecondo te cosa cambia per l’Europa con il voto in Spagna?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #spagna #pnrr #israele #ucraina",
+   "publicationDate": {
+    "dateTime": "2026-11-30T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 448122578,
+  "uuid": "-3659782562233695700",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3659782562233695700",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te cosa cambia per l’Europa con il voto in Spagna? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Spagna a destra, Sánchez lascia il Psoe\n2. Pnrr, ok Ue all’ultima rata\n3. Mosca: niente tregua nei negoziati\n4. Trump frena Israele sull’Iran\n5. Israele, Eisenkot tratta per il governo\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #spagna #pnrr #israele #ucraina",
+   "publicationDate": {
+    "dateTime": "2026-11-30T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 448122627,
+  "uuid": "2174167513700781297",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=2174167513700781297",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te cosa cambia per l’Europa con il voto in Spagna? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-11-30/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Spagna a destra, Sánchez lascia il Psoe\n2. Pnrr, ok Ue all’ultima rata\n3. Mosca: niente tregua nei negoziati\n4. Trump frena Israele sull’Iran\n5. Israele, Eisenkot tratta per il governo\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #spagna #pnrr #israele #ucraina",
+   "publicationDate": {
+    "dateTime": "2026-11-30T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Spagna, Pnrr e Russia: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
