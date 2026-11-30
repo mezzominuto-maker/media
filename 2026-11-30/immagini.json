@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "pxf19745565.jpg",
+    "tipo": "foto",
+    "id": "foto:19745565",
+    "link": "https://www.pexels.com/photo/19745565/",
+    "soggetto": "Congreso de los Diputados, Madrid"
+   },
+   {
+    "file": "pxf32469373.jpg",
+    "tipo": "foto",
+    "id": "foto:32469373",
+    "link": "https://www.pexels.com/photo/32469373/",
+    "soggetto": "Madrid dall'alto"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "px10956356.mp4",
+    "tipo": "video",
+    "id": "video:10956356:30",
+    "link": "https://www.pexels.com/video/10956356/",
+    "soggetto": "bandiera Ue al vento"
+   },
+   {
+    "file": "pxf15965061.jpg",
+    "tipo": "foto",
+    "id": "foto:15965061",
+    "link": "https://www.pexels.com/photo/15965061/",
+    "soggetto": "mazzette di banconote in euro"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "pxf8698362.jpg",
+    "tipo": "foto",
+    "id": "foto:8698362",
+    "link": "https://www.pexels.com/photo/8698362/",
+    "soggetto": "Piazza Rossa e Cremlino, Mosca (persone lontane, non riconoscibili)"
+   },
+   {
+    "file": "px11356691.mp4",
+    "tipo": "video",
+    "id": "video:11356691:25",
+    "link": "https://www.pexels.com/video/11356691/",
+    "soggetto": "mura e torri del Cremlino in inverno"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "pxf129112.jpg",
+    "tipo": "foto",
+    "id": "foto:129112",
+    "link": "https://www.pexels.com/photo/129112/",
+    "soggetto": "Casa Bianca"
+   },
+   {
+    "file": "px17907934.mp4",
+    "tipo": "video",
+    "id": "video:17907934:30",
+    "link": "https://www.pexels.com/video/17907934/",
+    "soggetto": "Casa Bianca, Washington"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "pxf7744325.jpg",
+    "tipo": "foto",
+    "id": "foto:7744325",
+    "link": "https://www.pexels.com/photo/7744325/",
+    "soggetto": "Gerusalemme dall'alto con la Cupola della Roccia"
+   },
+   {
+    "file": "pxf27358635.jpg",
+    "tipo": "foto",
+    "id": "foto:27358635",
+    "link": "https://www.pexels.com/photo/27358635/",
+    "soggetto": "mura e città vecchia di Gerusalemme"
+   }
+  ]
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "date_label": "Lunedì 30 novembre",
+ "news": [
+  [
+   "MONDO",
+   "Spagna a destra, Sánchez lascia il Psoe",
+   "Il Partito popolare vince e con Vox (52 seggi) ha la maggioranza assoluta. Sánchez si dimette da segretario.",
+   "Fonti: ANSA, Il Messaggero, Il Fatto Quotidiano"
+  ],
+  [
+   "ECONOMIA",
+   "Pnrr, ok Ue all’ultima rata: 28,4 miliardi",
+   "Via libera preliminare della Commissione europea alla decima e ultima rata per l’Italia.",
+   "Fonti: Sky TG24, Reuters, ANSA"
+  ],
+  [
+   "MONDO",
+   "Mosca: nessuna tregua durante i negoziati",
+   "Lavrov esclude di fermare le operazioni militari durante i colloqui. Mosca si dice aperta al dialogo con l’Europa.",
+   "Fonti: Xinhua, Türkiye Today"
+  ],
+  [
+   "USA",
+   "Trump frena Israele sull’Iran",
+   "Ad Axios: Israele eviti nuovi attacchi contro l’Iran finché non avrà un governo stabile.",
+   "Fonti: Agenzia Nova, Arab News"
+  ],
+  [
+   "MONDO",
+   "Israele, Eisenkot tratta per il governo",
+   "Trattative serrate con i partiti ultraortodossi per un esecutivo senza Netanyahu.",
+   "Fonti: ANSA, Il Sole 24 Ore"
+  ]
+ ],
+ "evidenza": [
+  "Spagna",
+  "ultima rata",
+  "nessuna tregua",
+  "sull’Iran",
+  "Eisenkot"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf19745565.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf32469373.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px10956356.mp4",
+    1.0,
+    0.45,
+    0.4
+   ],
+   [
+    "pxf15965061.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf8698362.jpg",
+    0,
+    0.75,
+    0.5
+   ],
+   [
+    "px11356691.mp4",
+    1.0,
+    0.55,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf129112.jpg",
+    0,
+    0.5,
+    0.45
+   ],
+   [
+    "px17907934.mp4",
+    1.0,
+    0.5,
+    0.4
+   ]
+  ],
+  [
+   [
+    "pxf7744325.jpg",
+    0,
+    0.5,
+    0.6
+   ],
+   [
+    "pxf27358635.jpg",
+    0,
+    0.5,
+    0.6
+   ]
+  ]
+ ]
+}
