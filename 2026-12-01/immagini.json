@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "pxf8698362.jpg",
+    "tipo": "foto",
+    "id": "foto:8698362",
+    "link": "https://www.pexels.com/photo/8698362/",
+    "soggetto": "Piazza Rossa e Cremlino, Mosca (persone lontane)"
+   },
+   {
+    "file": "px11356691.mp4",
+    "tipo": "video",
+    "id": "video:11356691:25",
+    "link": "https://www.pexels.com/video/11356691/",
+    "soggetto": "mura e torri del Cremlino in inverno"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "pxf29845109.jpg",
+    "tipo": "foto",
+    "id": "foto:29845109",
+    "link": "https://www.pexels.com/photo/29845109/",
+    "soggetto": "Tallinn dall'alto, mercatino di Natale"
+   },
+   {
+    "file": "pxf29845108.jpg",
+    "tipo": "foto",
+    "id": "foto:29845108",
+    "link": "https://www.pexels.com/photo/29845108/",
+    "soggetto": "Tallinn dall'alto in inverno"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "pxf356844.jpg",
+    "tipo": "foto",
+    "id": "foto:356844",
+    "link": "https://www.pexels.com/photo/356844/",
+    "soggetto": "Statua della Libertà, New York"
+   },
+   {
+    "file": "px6854091.mp4",
+    "tipo": "video",
+    "id": "video:6854091:30",
+    "link": "https://www.pexels.com/video/6854091/",
+    "soggetto": "cupola del Campidoglio di Washington con bandiera Usa"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "soggetto": "Roma dall'alto al tramonto"
+   },
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/16133374/",
+    "soggetto": "Vittoriano con bandiera italiana, Roma"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "pxf35027603.jpg",
+    "tipo": "foto",
+    "id": "foto:35027603",
+    "link": "https://www.pexels.com/photo/35027603/",
+    "soggetto": "sede del Parlamento europeo a Bruxelles"
+   },
+   {
+    "file": "px10956356.mp4",
+    "tipo": "video",
+    "id": "video:10956356:30",
+    "link": "https://www.pexels.com/video/10956356/",
+    "soggetto": "bandiera Ue al vento"
+   }
+  ]
+ }
+]
