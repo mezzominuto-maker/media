@@ -1,0 +1,118 @@
+{
+ "date_label": "Mercoledì 2 dicembre",
+ "news": [
+  [
+   "USA",
+   "Epstein, sì unanime del Senato Usa",
+   "Approvata la legge che consente a Stati e vittime di fare causa per avere i file. Ora la firma spetta a Trump.",
+   "Fonti: AP, CNN, CBS News"
+  ],
+  [
+   "ECONOMIA",
+   "Condono, maggioranza verso l’intesa",
+   "Nella manovra silenzio-assenso sulle pratiche arretrate e tempo ai Comuni fino al 2028.",
+   "Fonti: ANSA, Adnkronos, Leggo"
+  ],
+  [
+   "MONDO",
+   "Israele, Eisenkot cerca la maggioranza",
+   "Intesa con Bennett e Lapid per il nuovo governo, ma alla Knesset mancano ancora 13 seggi.",
+   "Fonti: agenzia Dire, ANSA, Notizie Geopolitiche"
+  ],
+  [
+   "SONDAGGI",
+   "Swg: il campo largo al 45,3%",
+   "Nel sondaggio per il Tg La7 il centrosinistra supera il centrodestra. Cresce il M5S, calano FdI e Pd.",
+   "Fonti: Adnkronos, Il Messaggero, Open"
+  ],
+  [
+   "MONDO",
+   "Ue, stallo sul patto di coalizione",
+   "All’Europarlamento nessuna intesa tra Ppe, Socialisti e Renew sul patto di coalizione.",
+   "Fonti: ANSA, Gazzetta di Parma"
+  ]
+ ],
+ "evidenza": [
+  "Epstein",
+  "Condono",
+  "Eisenkot",
+  "45,3%",
+  "stallo"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "px6133588.mp4",
+    1.0,
+    0.27,
+    0.5
+   ],
+   [
+    "px6854091.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf12530460.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px1197802.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf7744325.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf27358635.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5,
+    {
+     "luce": 1.3
+    }
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf31513702.jpg",
+    0,
+    0.55,
+    0.5
+   ],
+   [
+    "px10956356.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}
