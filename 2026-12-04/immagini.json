@@ -1,0 +1,97 @@
+[
+ {
+  "titolo": "Russia, incidente nel centro nucleare di Sarov",
+  "immagini": [
+   {
+    "file": "pxf11875346.jpg",
+    "tipo": "foto",
+    "id": "foto:11875346",
+    "link": "https://www.pexels.com/photo/photograph-of-a-russia-flag-under-a-blue-sky-11875346/",
+    "soggetto": "bandiera russa su cielo blu"
+   },
+   {
+    "file": "px11356691.mp4",
+    "tipo": "video",
+    "id": "video:11356691:25",
+    "link": "https://www.pexels.com/video/11356691/",
+    "soggetto": "mura e torri del Cremlino in inverno (autorità russe)"
+   }
+  ]
+ },
+ {
+  "titolo": "Sciopero generale, metro chiuse a Roma",
+  "immagini": [
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "soggetto": "Roma dall'alto al tramonto"
+   },
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/16133374/",
+    "soggetto": "Vittoriano con bandiera italiana, Roma"
+   }
+  ]
+ },
+ {
+  "titolo": "Sanità, sì al rinnovo del contratto",
+  "immagini": [
+   {
+    "file": "px5203510.mp4",
+    "tipo": "video",
+    "id": "video:5203510:30",
+    "link": "https://www.pexels.com/video/an-empty-hospital-hallway-5203510/",
+    "soggetto": "corridoio d'ospedale vuoto"
+   },
+   {
+    "file": "pxf3943746.jpg",
+    "tipo": "foto",
+    "id": "foto:3943746",
+    "link": "https://www.pexels.com/photo/3943746/",
+    "soggetto": "banconote in euro (stipendi)"
+   }
+  ]
+ },
+ {
+  "titolo": "Ucraina, Rubio agli alleati Nato su Mosca",
+  "immagini": [
+   {
+    "file": "pxf30473231.jpg",
+    "tipo": "foto",
+    "id": "foto:30473231",
+    "link": "https://www.pexels.com/photo/30473231/",
+    "soggetto": "bandiera ucraina nel cielo blu"
+   },
+   {
+    "file": "px6854091.mp4",
+    "tipo": "video",
+    "id": "video:6854091:30",
+    "link": "https://www.pexels.com/video/6854091/",
+    "soggetto": "cupola del Campidoglio di Washington con bandiera Usa"
+   }
+  ]
+ },
+ {
+  "titolo": "Arco di Trump, il giudice lo blocca ancora",
+  "immagini": [
+   {
+    "file": "pxf30565101.jpg",
+    "tipo": "foto",
+    "id": "foto:30565101",
+    "link": "https://www.pexels.com/photo/aerial-view-of-lincoln-memorial-and-reflecting-pool-30565101/",
+    "soggetto": "Lincoln Memorial e Reflecting Pool dall'alto (zona del progetto)"
+   },
+   {
+    "file": "pxf13727937.jpg",
+    "tipo": "foto",
+    "id": "foto:13727937",
+    "link": "https://www.pexels.com/photo/brown-concrete-bridge-over-body-of-water-13727937/",
+    "soggetto": "Arlington Memorial Bridge sul Potomac"
+   }
+  ]
+ }
+]
