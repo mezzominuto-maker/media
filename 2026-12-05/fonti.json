@@ -1,0 +1,73 @@
+[
+ {
+  "titolo": "Kiev, raid russo nella notte: 2 morti",
+  "fatti_chiave": [
+   "Raid notturno russo con missili e droni su Kiev: almeno 2 morti e 17 feriti (ANSA, Italpress, QN)",
+   "Mosca: 'massicci attacchi su industrie militari e siti energetici in Ucraina' (ANSA, QN)",
+   "Ue, Gb e Nato chiedono alla Russia di avviare negoziati 'senza ulteriori ritardi' (CanaleUno, Agenpress): non usato per spazio"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/mondo/2026/12/05/kiev-almeno-2-morti-e-17-feriti-nei-raid-notturni-russi-sulla-capitale_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html",
+   "https://www.italpress.com/guerra-ucraina-russia-aggiornamenti-sabato-5-dicembre/",
+   "https://www.quotidiano.net/esteri/mosca-massicci-attacchi-su-industrie-militari-e-siti-energetici-in-ucraina-nella-notte-raid-a-kiev-2-morti-e-17-feriti-lzf01n9a",
+   "https://www.ansa.it/sito/notizie/topnews/2026/12/05/mosca-massicci-attacchi-su-industrie-militari-e-siti-energetici-in-ucraina_e819a240-f547-4d51-be28-3c5d3e0390bb.html",
+   "https://www.lapresse.it/esteri/2026/12/05/ucraina-attacco-russo-su-kiev-almeno-due-morti-la-diretta/"
+  ],
+  "trend": "dati Google Trends non disponibili (pagina in copia del 27/10)"
+ },
+ {
+  "titolo": "Casa Bianca, Waltz nuovo portavoce",
+  "fatti_chiave": [
+   "Trump ha nominato l'ambasciatore Usa all'Onu Mike Waltz nuovo portavoce della Casa Bianca (NBC, CBS, Time, Sky TG24, Adnkronos, AGI)",
+   "Scartato: motivi dell'avvicendamento con Karoline Leavitt, non verificati"
+  ],
+  "link": [
+   "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
+   "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+   "https://tg24.sky.it/mondo/2026/12/05/mike-waltz-portavoce-casa-bianca",
+   "https://www.adnkronos.com/internazionale/esteri/casa-bianca-mike-waltz-portavoce-annuncio-trump_7k3dii4iFxl4IyKvTlBR8N"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Sanità pubblica, si manifesta a Roma",
+  "fatti_chiave": [
+   "5 dicembre: medici, infermieri, studenti e pazienti in piazza a Roma in difesa della sanità pubblica e contro la manovra (Sky TG24, QN, Il Fatto Quotidiano)",
+   "Nessun numero di partecipanti usato (non verificato)"
+  ],
+  "link": [
+   "https://tg24.sky.it/cronaca/2026/12/05/manifestazione-sanita-oggi",
+   "https://www.quotidiano.net/cronaca/medici-infermieri-studenti-manifestazione-sanita-roma-sxa22z1p",
+   "https://www.ilfattoquotidiano.it/2026/12/04/manifestazione-sanita-pubblica-roma-5-dicembre-notizie/8591201/"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Manovra, 20 emendamenti del governo",
+  "fatti_chiave": [
+   "Il governo ha depositato 20 emendamenti alla legge di bilancio (Il Giornale d'Italia, Il Politico Web, Capitalist)",
+   "525 milioni contro le minacce/guerra ibrida (Fanpage, Il Giornale d'Italia, Il Politico Web)",
+   "Scartati: 1 miliardo in più per il Fondo sanitario (solo AGI, 'si lavora'); Zes al Centro-Nord e fondo Pmi (una sola fonte chiara)"
+  ],
+  "link": [
+   "https://www.fanpage.it/politica/manovra-il-governo-punta-525-milioni-contro-la-guerra-ibrida-e-aumenta-i-fondi-per-la-cybersicurezza/",
+   "https://www.ilgiornaleditalia.it/news/politica/842537/manovra-2027-depositati-20-emendamenti-del-governo-525-mln-per-minacce-ibride-9-mln-contro-attacchi-informatici.html",
+   "https://www.ilpoliticoweb.it/manovra-2027-emendamenti-governo-minacce-ibride/"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Supermedia: campo largo al 45%",
+  "fatti_chiave": [
+   "Supermedia YouTrend-Agi: campo largo 45%, centrodestra 41,9% (senza Futuro Nazionale), FdI 27,5%, M5S 13,4% (Il Giornale d'Italia, Fanpage, Scuolainforma, Il Politico Web)",
+   "Scartati: Futuro Nazionale 6,2% vs 6,5% (fonti/sondaggi diversi); sondaggio YouTrend-Sky TG24 (FdI 27,4%, Pd 20,7%) non mescolato; 44,6% di Today (altro dato)"
+  ],
+  "link": [
+   "https://www.ilgiornaleditalia.it/news/politica/842393/sondaggi-politici-cdx-scende-al-41-9-campo-largo-sale-al-45-fdi-arretra-al-27-5-cresce-il-m5s-al-13-4.html",
+   "https://www.fanpage.it/politica/sondaggi-politici-il-centrodestra-perde-voti-e-il-m5s-cresce-il-campo-largo-stacca-meloni-di-tre-punti/",
+   "https://www.ilpoliticoweb.it/supermedia-youtrend-agi-dicembre-campo-largo-centrodestra-42/",
+   "https://www.lacnews24.it/politica/la-sfida-del-42-centrosinistra-al-45-centrodestra-al-41-9-vannacci-al-6-5-gli-ultimi-sondaggi-gjkjzjqc"
+  ],
+  "trend": ""
+ }
+]

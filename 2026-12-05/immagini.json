@@ -1,0 +1,97 @@
+[
+ {
+  "titolo": "Kiev, raid russo nella notte: 2 morti",
+  "immagini": [
+   {
+    "file": "pxf9955064.jpg",
+    "tipo": "foto",
+    "id": "foto:9955064",
+    "link": "https://www.pexels.com/photo/9955064/",
+    "soggetto": "Kiev dall'alto, monumento alla Madre Patria"
+   },
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/13414118/",
+    "soggetto": "Kiev vista da drone"
+   }
+  ]
+ },
+ {
+  "titolo": "Casa Bianca, Waltz nuovo portavoce",
+  "immagini": [
+   {
+    "file": "pxf129112.jpg",
+    "tipo": "foto",
+    "id": "foto:129112",
+    "link": "https://www.pexels.com/photo/129112/",
+    "soggetto": "facciata della Casa Bianca"
+   },
+   {
+    "file": "pxf11732296.jpg",
+    "tipo": "foto",
+    "id": "foto:11732296",
+    "link": "https://www.pexels.com/photo/11732296/",
+    "soggetto": "Casa Bianca dal parco in autunno"
+   }
+  ]
+ },
+ {
+  "titolo": "Sanità pubblica, si manifesta a Roma",
+  "immagini": [
+   {
+    "file": "pxf20100299.jpg",
+    "tipo": "foto",
+    "id": "foto:20100299",
+    "link": "https://www.pexels.com/photo/20100299/",
+    "soggetto": "mani di medico con stetoscopio (volto non visibile)"
+   },
+   {
+    "file": "px5203510.mp4",
+    "tipo": "video",
+    "id": "video:5203510:30",
+    "link": "https://www.pexels.com/video/5203510/",
+    "soggetto": "corridoio d'ospedale vuoto"
+   }
+  ]
+ },
+ {
+  "titolo": "Manovra, 20 emendamenti del governo",
+  "immagini": [
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "soggetto": "banconote in euro"
+   },
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "link": "Wikimedia Commons",
+    "soggetto": "Montecitorio di notte"
+   }
+  ]
+ },
+ {
+  "titolo": "Supermedia: campo largo al 45%",
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/aula.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/aula.jpg",
+    "link": "Wikimedia Commons",
+    "soggetto": "Aula della Camera"
+   },
+   {
+    "file": "pxf4736435.jpg",
+    "tipo": "foto",
+    "id": "foto:4736435",
+    "link": "https://www.pexels.com/photo/4736435/",
+    "soggetto": "bandiera italiana al vento"
+   }
+  ]
+ }
+]
