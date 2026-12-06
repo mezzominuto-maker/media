@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": "G20, Zelensky: “Non invitato, un errore”",
+  "immagini": [
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/13414118/",
+    "soggetto": "Kiev vista da drone"
+   },
+   {
+    "file": "pxf30147234.jpg",
+    "tipo": "foto",
+    "id": "foto:30147234",
+    "link": "https://www.pexels.com/photo/aerial-view-of-miami-in-sunlight-30147234/",
+    "soggetto": "Miami dall'alto (sede del G20)"
+   }
+  ]
+ },
+ {
+  "notizia": "Le Pen ad Atreju, Meloni in platea",
+  "immagini": [
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "soggetto": "Roma dall'alto al tramonto (Atreju si tiene a Roma)"
+   },
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/16133374/",
+    "soggetto": "Vittoriano con bandiera italiana, Roma"
+   }
+  ]
+ },
+ {
+  "notizia": "Condono, silenzio-assenso anche sui vincoli",
+  "immagini": [
+   {
+    "file": "pxf19390872.jpg",
+    "tipo": "foto",
+    "id": "foto:19390872",
+    "link": "https://www.pexels.com/photo/houses-on-hill-over-beach-in-town-on-amalfi-coast-in-italy-19390872/",
+    "soggetto": "case sulla collina in costiera amalfitana (area con vincoli paesaggistici, generica)"
+   },
+   {
+    "file": "px1197802.mp4",
+    "tipo": "video",
+    "id": "video:1197802:25",
+    "link": "https://www.pexels.com/video/1197802/",
+    "soggetto": "cantiere edile con gru (generico)"
+   }
+  ]
+ },
+ {
+  "notizia": "Manovra, 600 milioni in più alla sanità",
+  "immagini": [
+   {
+    "file": "pxf20100299.jpg",
+    "tipo": "foto",
+    "id": "foto:20100299",
+    "link": "https://www.pexels.com/photo/20100299/",
+    "soggetto": "mani di medico con stetoscopio (volto non visibile)"
+   },
+   {
+    "file": "px5203510.mp4",
+    "tipo": "video",
+    "id": "video:5203510:30",
+    "link": "https://www.pexels.com/video/5203510/",
+    "soggetto": "corridoio d'ospedale vuoto"
+   }
+  ]
+ },
+ {
+  "notizia": "Mike Waltz portavoce della Casa Bianca",
+  "immagini": [
+   {
+    "file": "pxf129112.jpg",
+    "tipo": "foto",
+    "id": "foto:129112",
+    "link": "https://www.pexels.com/photo/129112/",
+    "soggetto": "facciata della Casa Bianca"
+   },
+   {
+    "file": "px17907934.mp4",
+    "tipo": "video",
+    "id": "video:17907934:30",
+    "link": "https://www.pexels.com/video/17907934/",
+    "soggetto": "Casa Bianca, Washington (persone lontane)"
+   }
+  ]
+ }
+]
