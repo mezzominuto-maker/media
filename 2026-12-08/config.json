@@ -1,0 +1,141 @@
+{
+ "date_label": "Martedì 8 dicembre",
+ "news": [
+  [
+   "USA",
+   "Ocasio-Cortez si candida al Senato",
+   "Correrà nel 2028 per il seggio di New York di Chuck Schumer, che ha detto di non ricandidarsi.",
+   "Fonti: CBS News, UPI, The Hill"
+  ],
+  [
+   "ITALIA",
+   "Condono, in bozza l’autocertificazione",
+   "Se il Comune non risponde in 30 giorni basta una dichiarazione del privato. Musumeci: «alcune criticità».",
+   "Fonti: ANSA, Il Fatto Quotidiano, Sky TG24"
+  ],
+  [
+   "ECONOMIA",
+   "Superbonus, Giorgetti: «Li pagheremo tutti»",
+   "Ad Atreju il ministro dell’Economia conferma la modifica allo spalmacrediti.",
+   "Fonti: Sky TG24, Fanpage, Agrpress"
+  ],
+  [
+   "MONDO",
+   "Usa, ipotesi stop aiuti a Kiev",
+   "Secondo il Wall Street Journal, Hegseth sospenderebbe gli aiuti all’Ucraina se il Congresso non trova un accordo sulla spesa.",
+   "Fonti: Adnkronos, Wall Street Journal"
+  ],
+  [
+   "SONDAGGI",
+   "Swg: campo largo 45%, cdx 43,4%",
+   "FdI al 28,4%, Pd al 20,1%, M5S al 13,1%, Forza Italia al 7%, Avs al 6,2%.",
+   "Fonte: sondaggio Swg per TgLa7, 7 dicembre"
+  ]
+ ],
+ "evidenza": [
+  "Ocasio-Cortez",
+  "l’autocertificazione",
+  "Superbonus",
+  "stop aiuti a Kiev",
+  "campo largo 45%"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf13727887.jpg",
+    0,
+    0.5,
+    0.4
+   ],
+   [
+    "px12122308.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf276643.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px8441048.mp4",
+    1.0,
+    0.5,
+    0.6
+   ]
+  ],
+  [
+   [
+    "pxf5511097.jpg",
+    0,
+    0.7,
+    0.5
+   ],
+   [
+    "pxf28763701.jpg",
+    0,
+    0.45,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf4488457.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ]
+ ],
+ "sondaggio": {
+  "notizia": 4,
+  "titolo": "SONDAGGIO SWG PER TGLA7 · 7 DICEMBRE",
+  "barre": [
+   [
+    "Campo largo",
+    45.0
+   ],
+   [
+    "Centrodestra",
+    43.4
+   ],
+   [
+    "FdI",
+    28.4
+   ],
+   [
+    "Pd",
+    20.1
+   ],
+   [
+    "M5S",
+    13.1
+   ]
+  ]
+ }
+}

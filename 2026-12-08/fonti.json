@@ -1,0 +1,75 @@
+[
+ {
+  "titolo": "Ocasio-Cortez si candida al Senato",
+  "fatti_chiave": [
+   "Annuncio dell'8 dicembre 2026: candidatura al Senato Usa nelle elezioni del 2028",
+   "Seggio di New York di Chuck Schumer, leader dei democratici al Senato",
+   "Schumer ha detto domenica 6 dicembre che non si ricandida nel 2028",
+   "Citazione (CBS): \"Today I am declaring my intention to run for the United States Senate in 2028\"",
+   "SCARTATO: rinuncia esplicita alla corsa presidenziale (NBC lo titola, CBS no: non usato)"
+  ],
+  "link": [
+   "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
+   "https://www.upi.com/Top_News/US/2026/12/08/ocasio-cortez-announces-senate-campaign-schumer/9601796741227",
+   "https://thehill.com/homenews/campaign/6265230-alexandria-ocasio-cortez-announces-ny-senate-run/",
+   "https://www.quotidiano.net/esteri/alexandria-ocasio-cortez-senato-c488dc8e"
+  ],
+  "trend": "non disponibile (Google Trends non raggiungibile)"
+ },
+ {
+  "titolo": "Condono, in bozza l’autocertificazione",
+  "fatti_chiave": [
+   "Ultima bozza del Mit per smaltire le pratiche dei condoni 1985, 1994, 2003",
+   "Se il Comune non risponde entro 30 giorni l'attestazione è sostituita da una dichiarazione del privato (ANSA)",
+   "Musumeci (ministro Protezione civile): la proposta \"presenta alcune criticità\" (Il Fatto, Sky TG24)",
+   "Maggioranza ancora senza intesa; testo atteso entro giovedì 10 dicembre (Sky TG24)"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-bozza-del-condono-arriva-lautocertificazione-della-sanatoria.-tajani-rilancia-sulle_5267f2e9-1661-44b8-bf53-e75bff27c9e2.html",
+   "https://www.ilfattoquotidiano.it/2026/12/08/condono-edilizio-musumeci-salvini-notizie/8596126/",
+   "https://tg24.sky.it/economia/2026/12/08/manovra-2027-legge-di-bilancio-news"
+  ],
+  "trend": "non disponibile"
+ },
+ {
+  "titolo": "Superbonus, Giorgetti: «Li pagheremo tutti»",
+  "fatti_chiave": [
+   "Giorgetti ad Atreju conferma la modifica allo spalmacrediti del Superbonus",
+   "Citazione (Sky TG24): \"li pagheremo tutti\"; Agrpress: pagherà \"fino all'ultimo centesimo\"",
+   "Citazione: \"c'è stata la ribellione delle banche, delle imprese, delle forze politiche\"",
+   "SCARTATO: 'stop' vs 'modifica' (Sky titola stop, il testo dice modifica): usato 'modifica'; non citato 'retromarcia/provocazione' (solo Fanpage)"
+  ],
+  "link": [
+   "https://tg24.sky.it/economia/2026/12/08/manovra-2027-legge-di-bilancio-news",
+   "https://www.fanpage.it/politica/giorgetti-fa-retromarcia-sul-superbonus-in-manovra-era-una-provocazione-paghiamo-tutto-lanno-prossimo/",
+   "https://agrpress.it/giorgetti-ad-atreju-questo-governo-paghera-il-superbonus-fino-allultimo-centesimo/",
+   "https://www.ilfattoquotidiano.it/2026/12/07/superbonus-giorgetti-stop-consenso-notizie/8595761/"
+  ],
+  "trend": "non disponibile"
+ },
+ {
+  "titolo": "Usa, ipotesi stop aiuti a Kiev",
+  "fatti_chiave": [
+   "Secondo una bozza di memorandum ottenuta dal Wall Street Journal (riportata da Adnkronos), Hegseth si preparerebbe a sospendere gli aiuti all'Ucraina se il Congresso non trova un accordo sulla spesa (shutdown)",
+   "Usato condizionale e attribuzione al WSJ: notizia non ufficiale",
+   "SCARTATO: ritiro di migliaia di soldati dall'Europa e scadenza di venerdì (una sola fonte, non verificati)"
+  ],
+  "link": [
+   "https://www.adnkronos.com/internazionale/esteri/guerra-russia-ucraina-zelensky-finlandia-hegseth-ultime-news_4X0LvAmVXxL7FbDP4DSCdG"
+  ],
+  "trend": "non disponibile"
+ },
+ {
+  "titolo": "Swg: campo largo 45%, cdx 43,4%",
+  "fatti_chiave": [
+   "Sondaggio Swg per TgLa7, 7 dicembre 2026",
+   "Campo largo 45,0; centrodestra 43,4",
+   "FdI 28,4; Pd 20,1; M5S 13,1; FI 7,0; AVS 6,2; Futuro Nazionale 5,9; Lega 5,8"
+  ],
+  "link": [
+   "https://www.ilpoliticoweb.it/sondaggio-swg-7-dicembre-fdi-28-4-campo-largo/",
+   "https://www.adnkronos.com/politica/sondaggio-tg-la7-elezioni-voto-oggi-7-dicembre_6cfTNcVQooShXC9Y2bI2Za"
+  ],
+  "trend": "non disponibile"
+ }
+]

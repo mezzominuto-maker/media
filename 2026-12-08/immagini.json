@@ -1,0 +1,82 @@
+[
+ [
+  {
+   "file": "pxf13727887.jpg",
+   "tipo": "foto",
+   "id": "foto:13727887",
+   "link": "https://www.pexels.com/photo/us-capitol-building-13727887/",
+   "descrizione": "cupola del Campidoglio di Washington (sede del Senato Usa)"
+  },
+  {
+   "file": "px12122308.mp4",
+   "tipo": "video",
+   "id": "video:12122308:24",
+   "link": "https://www.pexels.com/video/drone-footage-of-new-york-city-skyline-12122308/",
+   "descrizione": "skyline di New York (Manhattan) dal drone"
+  }
+ ],
+ [
+  {
+   "file": "pxf276643.jpg",
+   "tipo": "foto",
+   "id": "foto:276643",
+   "link": "https://www.pexels.com/photo/aerial-photography-of-village-houses-and-buildings-with-brown-roofs-276643/",
+   "descrizione": "tetti e case di un paese italiano"
+  },
+  {
+   "file": "px8441048.mp4",
+   "tipo": "video",
+   "id": "video:8441048:30",
+   "link": "https://www.pexels.com/video/drone-footage-of-beautiful-houses-on-a-hill-8441048/",
+   "descrizione": "case di un paese in collina (stile italiano), dal drone"
+  }
+ ],
+ [
+  {
+   "file": "pxf5511097.jpg",
+   "tipo": "foto",
+   "id": "foto:5511097",
+   "link": "https://www.pexels.com/photo/view-of-building-facade-under-construction-works-5511097/",
+   "descrizione": "facciata di un edificio con ponteggi (lavori edilizi)"
+  },
+  {
+   "file": "pxf28763701.jpg",
+   "tipo": "foto",
+   "id": "foto:28763701",
+   "link": "https://www.pexels.com/photo/euro-banknotes-with-financial-documents-and-calculator-28763701/",
+   "descrizione": "banconote in euro e calcolatrice"
+  }
+ ],
+ [
+  {
+   "file": "px13414118.mp4",
+   "tipo": "video",
+   "id": "video:13414118:30",
+   "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/",
+   "descrizione": "Kiev dall'alto (drone)"
+  },
+  {
+   "file": "pxf4488457.jpg",
+   "tipo": "foto",
+   "id": "foto:4488457",
+   "link": "https://www.pexels.com/photo/united-states-capitol-building-under-the-sky-4488457/",
+   "descrizione": "Campidoglio di Washington (sede del Congresso)"
+  }
+ ],
+ [
+  {
+   "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+   "tipo": "foto",
+   "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+   "link": "Wikimedia Commons",
+   "descrizione": "Montecitorio di notte"
+  },
+  {
+   "file": "repo:spiegato/condono/foto/aula.jpg",
+   "tipo": "foto",
+   "id": "repo:spiegato/condono/foto/aula.jpg",
+   "link": "Wikimedia Commons",
+   "descrizione": "Aula della Camera"
+  }
+ ]
+]
