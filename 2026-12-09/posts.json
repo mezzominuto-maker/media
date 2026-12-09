@@ -1,0 +1,307 @@
+[
+ {
+  "etichetta": "b",
+  "descrizione": "Storia Instagram + Facebook",
+  "orario": "19:30",
+  "id": 461187638,
+  "uuid": "3558756300706628124",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=3558756300706628124",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-09T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "descrizione": "TikTok video",
+  "orario": "19:30",
+  "id": 461187670,
+  "uuid": "-1416441612465976217",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-1416441612465976217",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/cover.jpg",
+   "text": "Germania, per la prima volta dal dopoguerra l’ultradestra guida un Land. E poi Fed, Ucraina, manovra e bollette: le 5 notizie di oggi in 30 secondi. #mezzominuto #notizie #politica #germania #fed #ucraina #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-09T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "AfD in Sassonia-Anhalt, Fed e Ucraina: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "descrizione": "TikTok carosello",
+  "orario": "19:30",
+  "id": 461187698,
+  "uuid": "6845099453479732373",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=6845099453479732373",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di mercoledì 9 dicembre in 7 slide: AfD in Sassonia-Anhalt, Fed e tassi, colloqui sull’Ucraina, manovra e bollette. #mezzominuto #notizie #politica #germania #fed #ucraina #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-09T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "AfD in Sassonia-Anhalt, Fed e Ucraina: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "descrizione": "YouTube Short",
+  "orario": "19:30",
+  "id": 461187722,
+  "uuid": "-6097000397907343496",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-6097000397907343496",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/cover.jpg",
+   "text": "Germania: Ulrich Siegmund (AfD) è il primo presidente di un Land dell’ultradestra dal dopoguerra.\n\n1. Germania, l’ultradestra guida la Sassonia-Anhalt (ANSA, Sky TG24, LaPresse)\n2. Fed, secondo CNBC un’assistente di Trump ha scritto ai governatori per chiedere un taglio dei tassi (CNBC, Il Sole 24 Ore, Dire)\n3. Ucraina, secondo Kiev oggi nuovi colloqui con Usa e rappresentanti europei (ANSA, Il Sole 24 Ore, Teleborsa)\n4. Manovra, al via i voti sugli emendamenti in commissione Bilancio (Sky TG24, ANSA)\n5. Bollette, slitta il decreto con il taglio da 2,5 miliardi (Today, Fanpage, Benzinga Italia)\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-09T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "AfD in Sassonia-Anhalt, Fed e Ucraina: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "AfD",
+     "Sassonia-Anhalt",
+     "Fed",
+     "Ucraina",
+     "manovra",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "descrizione": "Reel Instagram",
+  "orario": "19:30",
+  "id": 461187745,
+  "uuid": "-3513884699451505662",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3513884699451505662",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/cover.jpg",
+   "text": "⏱️ Le 5 notizie di mercoledì 9 dicembre in mezzo minuto.\n\n1. Germania: Ulrich Siegmund (AfD) eletto presidente della Sassonia-Anhalt, primo dell’ultradestra dal dopoguerra\n2. Usa: secondo CNBC un’assistente di Trump ha scritto ai governatori della Fed per chiedere un taglio dei tassi\n3. Ucraina: secondo Kiev, oggi nuovi colloqui con Stati Uniti e rappresentanti europei\n4. Manovra: in commissione Bilancio al via i voti sugli emendamenti, si cerca l’intesa sul condono\n5. Bollette: slitta il decreto con il taglio da 2,5 miliardi\n\nSecondo te cosa cambia per la Germania con l’AfD alla guida della Sassonia-Anhalt?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #germania #fed #ucraina #manovra\n\n📷 Foto: Pexels, Wikimedia Commons",
+   "publicationDate": {
+    "dateTime": "2026-12-09T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "descrizione": "Carosello Facebook",
+  "orario": "20:00",
+  "id": 461187786,
+  "uuid": "6928258546635784302",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=6928258546635784302",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te cosa cambia per la Germania con l’AfD alla guida della Sassonia-Anhalt? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. AfD guida la Sassonia-Anhalt\n2. Fed, mail dalla Casa Bianca\n3. Ucraina, nuovi colloqui\n4. Manovra, voti sugli emendamenti\n5. Bollette, slitta il taglio\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #germania #fed #ucraina #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-09T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "descrizione": "Reel Facebook",
+  "orario": "19:30",
+  "id": 461187832,
+  "uuid": "3939777720328604959",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=3939777720328604959",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te cosa cambia per la Germania con l’AfD alla guida della Sassonia-Anhalt? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-09/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. AfD guida la Sassonia-Anhalt\n2. Fed, mail dalla Casa Bianca\n3. Ucraina, nuovi colloqui\n4. Manovra, voti sugli emendamenti\n5. Bollette, slitta il taglio\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #germania #fed #ucraina #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-09T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "AfD in Sassonia-Anhalt, Fed e Ucraina: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
