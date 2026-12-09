@@ -1,0 +1,74 @@
+[
+ {
+  "titolo": "Germania, l’ultradestra guida un Land",
+  "fatti_chiave": [
+   "Ulrich Siegmund (AfD) eletto ministro-presidente della Sassonia-Anhalt l'8 dicembre, alla seconda votazione",
+   "primo esponente dell'ultradestra a guidare un Land dal dopoguerra (ANSA, LaPresse, CdT)",
+   "scartato: citazione di Steinmeier (non verificata testualmente)"
+  ],
+  "link": [
+   "https://ansa.it/sito/notizie/mondo/2026/12/08/sassonia-anhalt-manca-la-maggioranza-per-siegmund-alla-prima-votazione_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html",
+   "https://tg24.sky.it/mondo/2026/12/08/afd-siegmund-votazione-sassonia-anhalt",
+   "https://www.lapresse.it/esteri/2026/12/08/siegmund-afd-eletto-in-sassonia-anhalt-e-primo-governatore-di-estrema-destra-in-germania-dal-dopoguerra/",
+   "https://www.ilfattoquotidiano.it/2026/12/08/afd-sassonia-anhalt-siegmund-voto-notizie/8596029/"
+  ],
+  "trend": "dati Google Trends non aggiornati (copia del 27/10)"
+ },
+ {
+  "titolo": "Fed, mail della Casa Bianca sui tassi",
+  "fatti_chiave": [
+   "secondo CNBC (e NYT) l'assistente di Trump Natalie Harp ha scritto via email ai membri del board della Fed per chiedere un taglio dei tassi",
+   "decisione della Fed attesa oggi 9 dicembre (in serata ora italiana)",
+   "scartato: 'atteso un rialzo' (previsione di mercato, non fatto); Dire titola 'Trump scrive', altre fonti 'un'assistente': usata la versione con l'assistente"
+  ],
+  "link": [
+   "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "https://www.ilsole24ore.com/art/federal-reserve-cnbc-assistente-trump-ha-scritto-board-fed-chiedere-taglio-tassi-AJ6ZqNgC",
+   "https://www.dire.it/09-12-2026/1297786-trump-scrive-funzionari-fed-usa-hanno-tasso-interesse-piu-alto-ingiusto-va-abbassato/",
+   "https://www.forbes.com/sites/siladityaray/2026/12/09/trump-reportedly-emailed-fed-governors-demanding-rate-cuts-ahead-of-key-policy-decision/",
+   "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Ucraina, nuovi colloqui con Usa e Ue",
+  "fatti_chiave": [
+   "Budanov (Kiev): oggi nuovi colloqui tra Ucraina, Usa e rappresentanti europei",
+   "scartati: bilancio degli attacchi notturni, intervista di Zelensky a Politico"
+  ],
+  "link": [
+   "https://ansa.it/europa/notizie/rubriche/altrenews/2026/12/09/-budanov-oggi-nuovi-colloqui-tra-ucraina-usa-e-rappresentanti-europei-_6ac769a2-1f2d-4ba4-b9cf-6195cfeebaca.html",
+   "https://www.teleborsa.it/News/2026/12/09/ucraina-oggi-colloqui-con-negoziatori-usa-ed-europa-143.html",
+   "https://www.ilsole24ore.com/art/ucraina-zelensky-trump-non-vuole-che-vinciamo-guerra-contro-russia-AJuodSgC"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Manovra, al via i voti sugli emendamenti",
+  "fatti_chiave": [
+   "da mercoledì 9 dicembre voto sugli emendamenti alla manovra 2027 in commissione Bilancio",
+   "nella maggioranza si cerca ancora la quadra sul condono (ANSA 9/12)",
+   "scartato: quale ramo del Parlamento (non verificato)"
+  ],
+  "link": [
+   "https://tg24.sky.it/economia/2026/12/09/manovra-2027-emendamenti-legge-di-bilancio-news-oggi",
+   "https://tg24.sky.it/economia/2026/12/07/manovra-2027-voto-condono-sanita-caro-bollette",
+   "https://ansa.it/sito/notizie/politica/2026/12/09/manovra-si-tenta-di-trovare-la-quadra-sul-condono_ade02969-16f2-47c6-bce1-02b05c884626.html"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Bollette, slitta il taglio da 2,5 miliardi",
+  "fatti_chiave": [
+   "slitta il decreto bollette con il taglio da 2,5 miliardi annunciato dal governo",
+   "scartato: nuova data (Fanpage indica il 2027, non confermato da altre fonti)"
+  ],
+  "link": [
+   "https://www.today.it/economia/taglio-bollette-nuovo-sconto-quando-per-chi.html",
+   "https://www.fanpage.it/politica/bollette-slitta-al-2027-il-nuovo-taglio-del-governo-meloni-nel-mirino-quote-fisse-e-oneri-di-sistema/",
+   "https://it.benzinga.com/news/italy/economy/decreto-bollette-rinviato-tetto-gas-italia",
+   "https://today.it/rassegna/start/ultime-notizie-oggi-9-dicembre-2026.html"
+  ],
+  "trend": ""
+ }
+]

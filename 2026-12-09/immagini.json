@@ -1,0 +1,97 @@
+[
+ {
+  "titolo": "Germania, l’ultradestra guida un Land",
+  "immagini": [
+   {
+    "file": "pxf18821868.jpg",
+    "tipo": "foto",
+    "id": "foto:18821868",
+    "link": "https://www.pexels.com/photo/view-of-magdeburg-and-the-magdeburg-cathedral-in-germany-18821868/",
+    "descrizione": "Magdeburgo (capoluogo della Sassonia-Anhalt) con il Duomo"
+   },
+   {
+    "file": "pxf9930672.jpg",
+    "tipo": "foto",
+    "id": "foto:9930672",
+    "link": "https://www.pexels.com/photo/germany-flag-pole-9930672/",
+    "descrizione": "bandiera tedesca su un edificio"
+   }
+  ]
+ },
+ {
+  "titolo": "Fed, mail della Casa Bianca sui tassi",
+  "immagini": [
+   {
+    "file": "pxf129112.jpg",
+    "tipo": "foto",
+    "id": "foto:129112",
+    "link": "https://www.pexels.com/photo/129112/",
+    "descrizione": "Casa Bianca"
+   },
+   {
+    "file": "px6700647.mp4",
+    "tipo": "video",
+    "id": "video:6700647:25:v",
+    "link": "https://www.pexels.com/video/close-up-shot-of-us-dollar-bills-6700647/",
+    "descrizione": "banconote in dollari su un tavolo (verticale)"
+   }
+  ]
+ },
+ {
+  "titolo": "Ucraina, nuovi colloqui con Usa e Ue",
+  "immagini": [
+   {
+    "file": "pxf9955064.jpg",
+    "tipo": "foto",
+    "id": "foto:9955064",
+    "link": "https://www.pexels.com/photo/9955064/",
+    "descrizione": "Kiev dall'alto, monumento alla Madre Patria"
+   },
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/13414118/",
+    "descrizione": "Kiev vista da drone"
+   }
+  ]
+ },
+ {
+  "titolo": "Manovra, al via i voti sugli emendamenti",
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto repo",
+    "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "link": "Wikimedia Commons",
+    "descrizione": "Montecitorio di notte"
+   },
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   }
+  ]
+ },
+ {
+  "titolo": "Bollette, slitta il taglio da 2,5 miliardi",
+  "immagini": [
+   {
+    "file": "pxf195029.jpg",
+    "tipo": "foto",
+    "id": "foto:195029",
+    "link": "https://www.pexels.com/photo/close-up-photography-of-stove-fire-195029/",
+    "descrizione": "fiamme blu del fornello a gas"
+   },
+   {
+    "file": "px5969386.mp4",
+    "tipo": "video",
+    "id": "video:5969386:24",
+    "link": "https://www.pexels.com/video/close-up-shot-of-fire-on-the-gas-stove-5969386/",
+    "descrizione": "fiamma del fornello a gas"
+   }
+  ]
+ }
+]

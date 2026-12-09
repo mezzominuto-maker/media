@@ -1,0 +1,115 @@
+{
+ "date_label": "Mercoledì 9 dicembre",
+ "news": [
+  [
+   "MONDO",
+   "Germania, l’ultradestra guida un Land",
+   "Ulrich Siegmund (AfD) eletto presidente della Sassonia-Anhalt: è il primo dell’ultradestra dal dopoguerra.",
+   "Fonti: ANSA, Sky TG24, LaPresse"
+  ],
+  [
+   "USA",
+   "Fed, mail della Casa Bianca sui tassi",
+   "Secondo CNBC, un’assistente di Trump ha scritto ai governatori per chiedere un taglio. Stasera la decisione.",
+   "Fonti: CNBC, Il Sole 24 Ore, Dire"
+  ],
+  [
+   "MONDO",
+   "Ucraina, nuovi colloqui con Usa e Ue",
+   "Secondo Kiev, oggi nuovi colloqui tra Ucraina, Stati Uniti e rappresentanti europei.",
+   "Fonti: ANSA, Il Sole 24 Ore, Teleborsa"
+  ],
+  [
+   "ITALIA",
+   "Manovra, al via i voti sugli emendamenti",
+   "In commissione Bilancio si votano le modifiche; nella maggioranza si cerca ancora l’intesa sul condono.",
+   "Fonti: Sky TG24, ANSA"
+  ],
+  [
+   "ECONOMIA",
+   "Bollette, slitta il taglio da 2,5 miliardi",
+   "Rinviato il decreto annunciato dal governo per ridurre le bollette delle famiglie.",
+   "Fonti: Today, Fanpage, Benzinga Italia"
+  ]
+ ],
+ "evidenza": [
+  "l’ultradestra",
+  "Fed",
+  "nuovi colloqui",
+  "emendamenti",
+  "Bollette"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf18821868.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf9930672.jpg",
+    0,
+    0.55,
+    0.4
+   ]
+  ],
+  [
+   [
+    "pxf129112.jpg",
+    0,
+    0.45,
+    0.5
+   ],
+   [
+    "px6700647.mp4",
+    1.0,
+    0.5,
+    0.55
+   ]
+  ],
+  [
+   [
+    "pxf9955064.jpg",
+    0,
+    0.6,
+    0.5
+   ],
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf195029.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px5969386.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}
