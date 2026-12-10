@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": "Putin: obiettivo principale il Donetsk",
+  "immagini": [
+   {
+    "file": "pxf30800585.jpg",
+    "tipo": "foto",
+    "id": "foto:30800585",
+    "link": "https://www.pexels.com/photo/snowy-evening-at-moscow-kremlin-during-winter-30800585/",
+    "soggetto": "Cremlino di Mosca, sera d'inverno con neve"
+   },
+   {
+    "file": "pxf12453164.jpg",
+    "tipo": "foto",
+    "id": "foto:12453164",
+    "link": "https://www.pexels.com/photo/photo-of-the-red-square-in-moscow-russia-12453164/",
+    "soggetto": "Piazza Rossa, Museo storico e torri del Cremlino"
+   }
+  ]
+ },
+ {
+  "notizia": "Meloni: bilancio Ue “non ricevibile”",
+  "immagini": [
+   {
+    "file": "pxf22046935.jpg",
+    "tipo": "foto",
+    "id": "foto:22046935",
+    "link": "https://www.pexels.com/photo/flag-of-european-columns-between-columns-22046935/",
+    "soggetto": "Bandiera Ue tra le colonne (Cinquantenario, Bruxelles)"
+   },
+   {
+    "file": "px10956356.mp4",
+    "tipo": "video",
+    "id": "video:10956356:30",
+    "link": "https://www.pexels.com/video/the-european-union-flag-waving-on-a-pole-10956356/",
+    "soggetto": "Bandiera Ue che sventola"
+   }
+  ]
+ },
+ {
+  "notizia": "Manovra, stop allo spalma-crediti",
+  "immagini": [
+   {
+    "file": "pxf5511097.jpg",
+    "tipo": "foto",
+    "id": "foto:5511097",
+    "link": "https://www.pexels.com/photo/view-of-building-facade-under-construction-works-5511097/",
+    "soggetto": "Facciata di palazzo con ponteggi e cappotto (lavori edilizi)"
+   },
+   {
+    "file": "pxf33000309.jpg",
+    "tipo": "foto",
+    "id": "foto:33000309",
+    "link": "https://www.pexels.com/photo/euro-banknotes-and-calculator-for-financial-analysis-33000309/",
+    "soggetto": "Banconote in euro e calcolatrice"
+   }
+  ]
+ },
+ {
+  "notizia": "Cina, Trump: “Prolungheremo la tregua”",
+  "immagini": [
+   {
+    "file": "px6618031.mp4",
+    "tipo": "video",
+    "id": "video:6618031:24",
+    "link": "https://www.pexels.com/video/drone-footage-of-cargo-containers-in-a-port-6618031/",
+    "soggetto": "Porto container con gru, ripresa dal drone"
+   },
+   {
+    "file": "pxf31226914.jpg",
+    "tipo": "foto",
+    "id": "foto:31226914",
+    "link": "https://www.pexels.com/photo/close-up-of-soybeans-ready-for-harvest-31226914/",
+    "soggetto": "Semi di soia"
+   }
+  ]
+ },
+ {
+  "notizia": "FdI primo partito al 26,4%",
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "link": "Wikimedia Commons",
+    "soggetto": "Montecitorio di notte"
+   },
+   {
+    "file": "repo:spiegato/condono/foto/aula.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/aula.jpg",
+    "link": "Wikimedia Commons",
+    "soggetto": "Aula della Camera"
+   }
+  ]
+ }
+]

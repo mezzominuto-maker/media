@@ -1,0 +1,115 @@
+{
+ "date_label": "Giovedì 10 dicembre",
+ "news": [
+  [
+   "MONDO",
+   "Putin: obiettivo principale il Donetsk",
+   "Conferenza di fine anno: per Putin il Donetsk è l’obiettivo principale e l’arsenale nucleare russo supera la Nato.",
+   "Fonti: ANSA, LaPresse, Adnkronos"
+  ],
+  [
+   "ITALIA",
+   "Meloni: bilancio Ue “non ricevibile”",
+   "Alla Camera, in vista del Consiglio europeo, Meloni sulla proposta di bilancio Ue: “accordo lontano”.",
+   "Fonti: ANSA, Tgcom24"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, stop allo spalma-crediti",
+   "Cinque emendamenti del governo: via la spalmatura dei crediti Superbonus e voucher per l’IA alle imprese.",
+   "Fonti: ANSA, Il Sole 24 Ore"
+  ],
+  [
+   "USA",
+   "Cina, Trump: “Prolungheremo la tregua”",
+   "Trump annuncia che la tregua sui dazi con Pechino, in scadenza il 10 gennaio, sarà prolungata. Durata non indicata.",
+   "Fonti: ANSA, Al Jazeera"
+  ],
+  [
+   "SONDAGGI",
+   "FdI primo partito al 26,4%",
+   "Sondaggio Human Index per Adnkronos: Fratelli d’Italia in testa; tra i leader Meloni al 40,3%.",
+   "Fonte: Adnkronos"
+  ]
+ ],
+ "evidenza": [
+  "Donetsk",
+  "“non ricevibile”",
+  "spalma-crediti",
+  "tregua”",
+  "26,4%"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf30800585.jpg",
+    0,
+    0.55,
+    0.5
+   ],
+   [
+    "pxf12453164.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf22046935.jpg",
+    0,
+    0.5,
+    0.45
+   ],
+   [
+    "px10956356.mp4",
+    1.0,
+    0.4,
+    0.4
+   ]
+  ],
+  [
+   [
+    "pxf5511097.jpg",
+    0,
+    0.65,
+    0.5
+   ],
+   [
+    "pxf33000309.jpg",
+    0,
+    0.6,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px6618031.mp4",
+    1.0,
+    0.45,
+    0.5
+   ],
+   [
+    "pxf31226914.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}
