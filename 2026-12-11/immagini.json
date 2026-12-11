@@ -1,0 +1,90 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "px6072060.mp4",
+    "tipo": "video",
+    "id": "video:6072060:30",
+    "link": "https://www.pexels.com/video/aerial-view-of-zaporizhia-in-ukraine-6072060/",
+    "descrizione": "Zaporizhzhia dall'alto, cielo coperto (due momenti dello stesso video)"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "pxf13727887.jpg",
+    "tipo": "foto",
+    "id": "foto:13727887",
+    "link": "https://www.pexels.com/photo/13727887/",
+    "descrizione": "cupola del Campidoglio di Washington (sede del Congresso)"
+   },
+   {
+    "file": "px6133588.mp4",
+    "tipo": "video",
+    "id": "video:6133588:30",
+    "link": "https://www.pexels.com/video/sunrise-over-united-states-capitol-6133588/",
+    "descrizione": "Campidoglio di Washington all'alba"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "px8549407.mp4",
+    "tipo": "video",
+    "id": "video:8549407:25",
+    "link": "https://www.pexels.com/video/an-suv-driving-on-the-road-on-a-rainy-day-8549407/",
+    "descrizione": "Suv bianco su strada bagnata"
+   },
+   {
+    "file": "pxf10942780.jpg",
+    "tipo": "foto",
+    "id": "foto:10942780",
+    "link": "https://www.pexels.com/photo/white-off-road-car-parked-beside-the-road-in-mountains-10942780/",
+    "descrizione": "piccolo fuoristrada azzurro parcheggiato a bordo strada"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "px8441048.mp4",
+    "tipo": "video",
+    "id": "video:8441048:30",
+    "link": "https://www.pexels.com/video/8441048/",
+    "descrizione": "case di un paese italiano in collina (condono edilizio)"
+   },
+   {
+    "file": "pxf12530460.jpg",
+    "tipo": "foto",
+    "id": "foto:12530460",
+    "link": "https://www.pexels.com/photo/12530460/",
+    "descrizione": "tetti di edifici dall'alto"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "pxf6791897.jpg",
+    "tipo": "foto",
+    "id": "foto:6791897",
+    "link": "https://www.pexels.com/photo/modern-high-glass-building-with-a-european-union-flag-6791897/",
+    "descrizione": "edificio in vetro con bandiera Ue"
+   },
+   {
+    "file": "pxf8698362.jpg",
+    "tipo": "foto",
+    "id": "foto:8698362",
+    "link": "https://www.pexels.com/photo/8698362/",
+    "descrizione": "Piazza Rossa e Cremlino, Mosca (persone lontane)"
+   }
+  ]
+ }
+]
