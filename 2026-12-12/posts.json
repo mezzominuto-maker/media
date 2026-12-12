@@ -1,0 +1,299 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 465401388,
+  "uuid": "-3687524144939513217",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3687524144939513217",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-12T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 465401408,
+  "uuid": "-7285114677387047458",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-7285114677387047458",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/cover.jpg",
+   "text": "Ucraina: Trump annuncia la tregua per Capodanno e Natale ortodosso, secondo lui accettata da Putin. Ok di Zelensky. Poi Serbia, shutdown Usa, corteo a Roma e pensioni. #mezzominuto #notizie #politica #ucraina #serbia #shutdown #pensioni",
+   "publicationDate": {
+    "dateTime": "2026-12-12T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Tregua in Ucraina, Serbia e shutdown: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 465401432,
+  "uuid": "-3379110547606779333",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3379110547606779333",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di oggi in 7 slide: tregua in Ucraina, esplosioni in Serbia, fondi Usa, corteo a Roma e manovra. #mezzominuto #notizie #politica #ucraina #serbia #shutdown #pensioni",
+   "publicationDate": {
+    "dateTime": "2026-12-12T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Tregua in Ucraina, Serbia e shutdown: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 465401452,
+  "uuid": "9040349252241934056",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=9040349252241934056",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/cover.jpg",
+   "text": "Trump annuncia una tregua in Ucraina per Capodanno e Natale ortodosso.\n\n1. Ucraina, Trump annuncia la tregua per Capodanno e Natale ortodosso: ok di Putin e Zelensky secondo Trump\n2. Serbia, esplosioni in una fabbrica di esplosivi vicino a Belgrado: almeno 11 morti\n3. Usa, il Congresso approva i fondi: evitato lo shutdown\n4. Roma, corteo Usb contro carovita e riarmo: tensione con la polizia\n5. Manovra, nodo rivalutazione delle pensioni\n\nFonti: Adnkronos, AGI, Open, Il Post, Sky TG24, Il Sole 24 Ore, ANSA, NBC News, NPR, L’Indipendente, SoldiOnline, Il Nord Est\n📷 Foto e video: Pexels\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-12T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Tregua in Ucraina, Serbia e shutdown: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "tregua Ucraina",
+     "Serbia",
+     "shutdown",
+     "pensioni",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 465401463,
+  "uuid": "-1533819867087945449",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-1533819867087945449",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/cover.jpg",
+   "text": "⏱️ Le 5 notizie di sabato 12 dicembre in mezzo minuto.\n\n1. Ucraina, Trump annuncia la tregua per Capodanno e Natale ortodosso: ok di Putin e Zelensky secondo Trump\n2. Serbia, esplosioni in una fabbrica di esplosivi vicino a Belgrado: almeno 11 morti\n3. Usa, il Congresso approva i fondi: evitato lo shutdown\n4. Roma, corteo Usb contro carovita e riarmo: tensione con la polizia\n5. Manovra, nodo rivalutazione delle pensioni\n\nSecondo te la tregua delle feste in Ucraina reggerà?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #ucraina #serbia #shutdown #pensioni",
+   "publicationDate": {
+    "dateTime": "2026-12-12T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 465401474,
+  "uuid": "6564430723081585693",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=6564430723081585693",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te la tregua delle feste in Ucraina reggerà? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Ucraina, Trump annuncia la tregua\n2. Serbia, esplode una fabbrica\n3. Usa, evitato lo shutdown\n4. Corteo a Roma contro il carovita\n5. Pensioni, nodo rivalutazione\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #serbia #shutdown #pensioni",
+   "publicationDate": {
+    "dateTime": "2026-12-12T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 465401487,
+  "uuid": "-7035527544429919480",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-7035527544429919480",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te la tregua delle feste in Ucraina reggerà? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-12/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Ucraina, Trump annuncia la tregua\n2. Serbia, esplode una fabbrica\n3. Usa, evitato lo shutdown\n4. Corteo a Roma contro il carovita\n5. Pensioni, nodo rivalutazione\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #serbia #shutdown #pensioni",
+   "publicationDate": {
+    "dateTime": "2026-12-12T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Tregua in Ucraina, Serbia e shutdown: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
