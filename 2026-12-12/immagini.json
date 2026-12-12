@@ -1,0 +1,97 @@
+[
+ {
+  "titolo": "Ucraina, Trump annuncia la tregua",
+  "immagini": [
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/13414118/",
+    "descrizione": "Kiev vista da drone"
+   },
+   {
+    "file": "pxf30800585.jpg",
+    "tipo": "foto",
+    "id": "foto:30800585",
+    "link": "https://www.pexels.com/photo/30800585/",
+    "descrizione": "Cremlino di Mosca, sera d'inverno con neve"
+   }
+  ]
+ },
+ {
+  "titolo": "Serbia, esplode fabbrica di esplosivi",
+  "immagini": [
+   {
+    "file": "pxf19428347.jpg",
+    "tipo": "foto",
+    "id": "foto:19428347",
+    "link": "https://www.pexels.com/photo/cityscape-of-belgrade-with-church-of-saint-sava-19428347/",
+    "descrizione": "Belgrado con il tempio di San Sava (luogo, nessuna immagine dell'evento)"
+   },
+   {
+    "file": "pxf16401687.jpg",
+    "tipo": "foto",
+    "id": "foto:16401687",
+    "link": "https://www.pexels.com/photo/drone-view-of-belgrade-cityscape-16401687/",
+    "descrizione": "Belgrado dall'alto (drone), tetti della città"
+   }
+  ]
+ },
+ {
+  "titolo": "Usa, evitato lo shutdown",
+  "immagini": [
+   {
+    "file": "px6133588.mp4",
+    "tipo": "video",
+    "id": "video:6133588:30",
+    "link": "https://www.pexels.com/video/sunrise-over-united-states-capitol-6133588/",
+    "descrizione": "Campidoglio di Washington all'alba (sede del Congresso)"
+   },
+   {
+    "file": "pxf13727887.jpg",
+    "tipo": "foto",
+    "id": "foto:13727887",
+    "link": "https://www.pexels.com/photo/13727887/",
+    "descrizione": "cupola del Campidoglio di Washington"
+   }
+  ]
+ },
+ {
+  "titolo": "Roma, corteo contro carovita e riarmo",
+  "immagini": [
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/16133374/",
+    "descrizione": "Vittoriano con bandiera italiana, Roma (luogo, nessuna immagine del corteo)"
+   },
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "descrizione": "Roma dall'alto al tramonto"
+   }
+  ]
+ },
+ {
+  "titolo": "Pensioni, nodo rivalutazione",
+  "immagini": [
+   {
+    "file": "pxf28763701.jpg",
+    "tipo": "foto",
+    "id": "foto:28763701",
+    "link": "https://www.pexels.com/photo/28763701/",
+    "descrizione": "banconote in euro e calcolatrice"
+   },
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   }
+  ]
+ }
+]

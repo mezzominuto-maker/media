@@ -1,0 +1,83 @@
+[
+ {
+  "titolo": "Ucraina, Trump annuncia la tregua",
+  "fatti_chiave": [
+   "Trump annuncia dopo la telefonata con Putin una tregua per Capodanno e il Natale ortodosso",
+   "Secondo Trump Putin ha accettato; Zelensky ha dato il via libera",
+   "SCARTATO: durata della tregua (4 giorni per Il Messaggero/Milano Finanza, 9 giorni per altre fonti, due finestre 31 dic-2 gen e 6-8 gen per Il Giornale d'Italia)",
+   "SCARTATO: scambio di prigionieri (una sola fonte)"
+  ],
+  "link": [
+   "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-festivita-trump-putin-zelensky_6I5ePD1FIkJ1FPYgAtYWxK",
+   "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
+   "https://www.open.online/2026/12/11/guerra-russia-ucraina-trump-putin-11-dic-diretta/",
+   "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+   "https://www.leggo.it/esteri/news/12_dicembre_2026_russia_ucraina_tregua_natale_cosa_succede_ora_trump_putin-9945746.html"
+  ],
+  "trend": "nessun termine politico specifico nei primi 25; notizia in apertura su Sky TG24, Leggo, Milano Finanza"
+ },
+ {
+  "titolo": "Serbia, esplode fabbrica di esplosivi",
+  "fatti_chiave": [
+   "Esplosioni nella fabbrica di esplosivi Prva Iskra a Baric, vicino a Belgrado",
+   "Almeno 11 morti (Il Post, Sky TG24, Il Sole 24 Ore, Il Messaggero, L'Indipendente)",
+   "Oltre mille feriti (Sky TG24: mille; Sole/Messaggero/L'Indipendente: 1.600) → scritto 'oltre mille'",
+   "SCARTATO: ipotesi di sabotaggio (non esclusa da Vucic secondo alcune fonti, non verificata)",
+   "SCARTATO: bilanci provvisori discordanti (1 morto, 7 morti, 600/700/1.300 feriti nelle prime ore)"
+  ],
+  "link": [
+   "https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/",
+   "https://tg24.sky.it/mondo/2026/12/12/esplosioni-belgrado-news",
+   "https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC",
+   "https://www.ilmessaggero.it/mondo/serbia_maxi_esplosione_belgrado_fabbrica_esplosivi_prva_iskra_cosa_e_successo-9946498.html",
+   "https://www.lindipendente.online/2026/12/12/serbia-esplosioni-e-incendi-in-2-fabbriche-della-difesa-almeno-11-morti-e-1-600-feriti/"
+  ],
+  "trend": "serbia 20K+ (correlati: serbia esplosione fabbrica, belgrado)"
+ },
+ {
+  "titolo": "Usa, evitato lo shutdown",
+  "fatti_chiave": [
+   "Il Senato ha approvato la legge di finanziamento provvisorio, già passata alla Camera: shutdown evitato",
+   "Il testo va alla firma di Trump",
+   "SCARTATO: firma già avvenuta (non confermata da fonti del giorno)"
+  ],
+  "link": [
+   "https://lavocedinewyork.com/ansa/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo/",
+   "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+   "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+   "https://www.washingtonpost.com/business/2026/12/11/shutdown-senate-house-spending-trump-government/b9e675cc-f584-11f1-86fa-1c77a3d526b5_story.html",
+   "https://www.firstonline.info/usa-il-congresso-approva-il-bilancio-provvisorio-scongiurato-per-ora-lo-shutdown-trump-pronto-a-firmare/"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Roma, corteo contro carovita e riarmo",
+  "fatti_chiave": [
+   "Manifestazione nazionale Usb a Roma contro carovita e riarmo",
+   "Tensione con la polizia; secondo ANSA usati gli idranti (scontri riportati anche da L'Indipendente e Lo Speciale)",
+   "SCARTATO: dettagli su feriti/fermati (non verificati)"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/corteo-a-roma-contro-il-carovita-e-il-riarmo.-tensione-con-la-polizia-usati-gli_91e8bab2-27cb-4056-a260-59aa847aa792.html",
+   "https://www.lindipendente.online/2026/12/12/roma-al-via-il-corteo-contro-il-carovita-primi-scontri-in-via-volturno/",
+   "https://tg24.sky.it/cronaca/2026/12/12/manifestazione-nazionale-12-dicembre-usb-roma",
+   "https://www.fanpage.it/roma/manifestazione-a-roma-in-piazza-contro-il-carovita-tensioni-fra-studenti-e-polizia/"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Pensioni, nodo rivalutazione",
+  "fatti_chiave": [
+   "Manovra 2027: secondo Il Sole 24 Ore l'obiettivo è ridurre la platea toccata dal taglio alla rivalutazione delle pensioni",
+   "Cisl (Fumarola): 'la stretta sulla rivalutazione delle pensioni è ingiusta, va cancellata'",
+   "SCARTATO: soglia della rivalutazione piena (3.000 euro lordi per Il Sud 24, 3.059 euro nell'emendamento citato da Il Messaggero): ipotesi non definitive"
+  ],
+  "link": [
+   "https://www.ilsole24ore.com/art/manovra-si-riparte-nodi-aperti-le-pensioni-l-obiettivo-e-ridurre-platea-toccata-taglio-rivalutazione-AJVNBnfC",
+   "https://www.ilnordest.it/italia-ed-esteri/fumarola-la-stretta-sulla-rivalutazione-delle-pensioni-e-ingiusta-va-cancellata-vcc57kwj",
+   "https://www.soldionline.it/notizie/economia-politica/pensioni-perche-la-cisl-attacca-la-stretta-sulla-rivalutazione",
+   "https://www.ilsud24.it/2026/12/12/manovra-rivalutazione-pensioni-3000-euro/"
+  ],
+  "trend": "patrimonio 5K+ (ricchezza), indiretto"
+ }
+]
