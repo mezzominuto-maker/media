@@ -1,0 +1,121 @@
+{
+ "date_label": "Lunedì 14 dicembre",
+ "news": [
+  [
+   "MONDO",
+   "Tregua, Mosca dice sì anche al 25 dicembre",
+   "Dopo Capodanno e Natale ortodosso, la Russia accetta di fermarsi anche per il Natale cattolico, come chiesto da Trump.",
+   "Fonti: ANSA, Quotidiano Nazionale, Il Giornale"
+  ],
+  [
+   "USA",
+   "G20 al via a Miami, Putin in video",
+   "Il Cremlino: al vertice si parlerà solo di economia. Confermato il bilaterale tra Trump e Meloni.",
+   "Fonti: ANSA, Adnkronos, Il Giornale"
+  ],
+  [
+   "ITALIA",
+   "Campo largo, vertice Schlein-Conte",
+   "Conte: “Sull’Ucraina accetterò il verdetto delle primarie”. Schlein: “Stiamo lavorando per l’unità”.",
+   "Fonti: Italpress, Il Mattino, Open"
+  ],
+  [
+   "ECONOMIA",
+   "Condono, c’è l’intesa nella maggioranza",
+   "Alle soprintendenze 12 mesi “effettivi” per il parere. Via libera del ministro della Cultura Giuli.",
+   "Fonti: ANSA, Il Fatto Quotidiano, Teleborsa"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, nuovo vertice sulle pensioni",
+   "Incontro tra governo e relatori: l’obiettivo è ridurre la platea toccata dal taglio alla rivalutazione.",
+   "Fonti: Il Sole 24 Ore, Quotidiano Nazionale"
+  ]
+ ],
+ "evidenza": [
+  "Tregua",
+  "G20",
+  "Schlein-Conte",
+  "Condono",
+  "pensioni"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf30800585.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf30147234.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px19109604.mp4",
+    1.0,
+    0.6,
+    0.5,
+    {
+     "luce": 1.4
+    }
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px8441048.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf12530460.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf20407406.jpg",
+    0,
+    0.5,
+    0.5,
+    {
+     "luce": 1.3
+    }
+   ],
+   [
+    "pxf28763701.jpg",
+    0,
+    0.4,
+    0.5
+   ]
+  ]
+ ]
+}
