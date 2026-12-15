@@ -1,0 +1,300 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 469834408,
+  "uuid": "-6846531387842542648",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-6846531387842542648",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-15T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 469834444,
+  "uuid": "489529223411419009",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=489529223411419009",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/cover.jpg",
+   "text": "G20 di Miami, Trump agli europei: «Alcuni di voi non mi piacciono». Poi Quota 64, Meloni su Putin, sondaggio Swg e manovra. 📷 Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #g20 #pensioni #manovra #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-15T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Trump al G20, Quota 64 e Meloni: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 469834474,
+  "uuid": "4318929911197221237",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=4318929911197221237",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di martedì 15 dicembre da scorrere: G20, pensioni, sondaggi e manovra. 📷 Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #g20 #pensioni #manovra #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-15T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Trump al G20, Quota 64 e Meloni: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 469834495,
+  "uuid": "3150572936682357147",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=3150572936682357147",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/cover.jpg",
+   "text": "Al G20 di Miami Trump agli europei: «Alcuni di voi non mi piacciono».\n\n1. G20, Trump contro gli europei su Putin: «Alcuni di voi non mi piacciono»\n2. Pensioni: emendamento del governo per Quota 64 da maggio 2027\n3. G20, Meloni critica Putin sull’Ucraina\n4. Swg per Tg La7: Pd sotto il 20%, cala anche FdI\n5. Manovra: la maggioranza punta all’Aula domenica\n\nFonti: Open, Quotidiano Nazionale, ANSA, Sky TG24, Il Post, L’Unione Sarda, Tg La7, Il Sole 24 Ore. 📷 Foto: Pexels, Wikimedia Commons\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-15T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Trump al G20, Quota 64 e Meloni: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "g20",
+     "trump",
+     "quota 64",
+     "pensioni",
+     "sondaggio swg",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 469834529,
+  "uuid": "-3654370808715261811",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3654370808715261811",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/cover.jpg",
+   "text": "⏱️ Le 5 notizie di martedì 15 dicembre in mezzo minuto.\n\n1. G20, Trump contro gli europei su Putin: «Alcuni di voi non mi piacciono»\n2. Pensioni: emendamento del governo per Quota 64 da maggio 2027\n3. G20, Meloni critica Putin sull’Ucraina\n4. Swg per Tg La7: Pd sotto il 20%, cala anche FdI\n5. Manovra: la maggioranza punta all’Aula domenica\n\nSecondo te, il G20 di Miami avvicina la pace in Ucraina?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #g20 #pensioni #manovra #sondaggi\n\n📷 Foto: Pexels, Wikimedia Commons",
+   "publicationDate": {
+    "dateTime": "2026-12-15T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 469834546,
+  "uuid": "-3636917832258993430",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3636917832258993430",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, il G20 di Miami avvicina la pace in Ucraina? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. G20, Trump contro gli europei su Putin\n2. Quota 64 in un emendamento\n3. Meloni critica Putin al G20\n4. Swg: Pd sotto il 20%\n5. Manovra, obiettivo Aula domenica\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #g20 #pensioni #manovra #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-15T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 469834576,
+  "uuid": "-4963678108020946885",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-4963678108020946885",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, il G20 di Miami avvicina la pace in Ucraina? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-15/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. G20, Trump contro gli europei su Putin\n2. Quota 64 in un emendamento\n3. Meloni critica Putin al G20\n4. Swg: Pd sotto il 20%\n5. Manovra, obiettivo Aula domenica\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #g20 #pensioni #manovra #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-15T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Trump al G20, Quota 64 e Meloni: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
