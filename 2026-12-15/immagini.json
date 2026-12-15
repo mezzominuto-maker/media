@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "px19109604.mp4",
+    "tipo": "video",
+    "id": "video:19109604:24",
+    "link": "https://www.pexels.com/video/19109604/",
+    "descrizione": "skyline di Miami di notte dal drone (sede del G20)"
+   },
+   {
+    "file": "pxf30147234.jpg",
+    "tipo": "foto",
+    "id": "foto:30147234",
+    "link": "https://www.pexels.com/photo/30147234/",
+    "descrizione": "Miami dall'alto, di giorno (sede del G20)"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "pxf20407406.jpg",
+    "tipo": "foto",
+    "id": "foto:20407406",
+    "link": "https://www.pexels.com/photo/20407406/",
+    "descrizione": "mani di una persona anziana con monete (pensioni)"
+   },
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "pxf30800585.jpg",
+    "tipo": "foto",
+    "id": "foto:30800585",
+    "link": "https://www.pexels.com/photo/30800585/",
+    "descrizione": "Cremlino di Mosca, sera d'inverno con neve"
+   },
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/13414118/",
+    "descrizione": "Kiev vista da drone"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/16133374/",
+    "descrizione": "Vittoriano con bandiera italiana, Roma"
+   },
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "descrizione": "Roma dall'alto al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "link": "Wikimedia Commons",
+    "descrizione": "Montecitorio di notte (sede della Camera)"
+   },
+   {
+    "file": "repo:spiegato/condono/foto/aula.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/aula.jpg",
+    "link": "Wikimedia Commons",
+    "descrizione": "Aula della Camera"
+   }
+  ]
+ }
+]

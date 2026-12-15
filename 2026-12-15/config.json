@@ -1,0 +1,115 @@
+{
+ "date_label": "Martedì 15 dicembre",
+ "news": [
+  [
+   "USA",
+   "G20, Trump contro gli europei su Putin",
+   "A cena coi leader: «Alcuni di voi non mi piacciono». Sulla pace in Ucraina: «Il tango si balla in due».",
+   "Fonti: Open, Quotidiano Nazionale"
+  ],
+  [
+   "ECONOMIA",
+   "Pensioni, Quota 64 in un emendamento",
+   "Il governo la propone in manovra con avvio da maggio 2027. L’emendamento deve ora essere votato.",
+   "Fonti: ANSA, Sky TG24"
+  ],
+  [
+   "MONDO",
+   "G20, Meloni critica Putin sull’Ucraina",
+   "Con Putin collegato in video, la premier ha definito devastante l’impatto della guerra.",
+   "Fonti: Il Post, L’Unione Sarda"
+  ],
+  [
+   "SONDAGGI",
+   "Swg: Pd sotto il 20%, cala anche FdI",
+   "Sondaggio per il Tg La7: cresce il M5S, il centrosinistra resta avanti ma il centrodestra si avvicina.",
+   "Fonti: Tg La7, Quotidiano Nazionale"
+  ],
+  [
+   "ITALIA",
+   "Manovra, obiettivo Aula domenica",
+   "La maggioranza punta a chiudere sabato in commissione. Via libera finale atteso entro fine anno.",
+   "Fonti: ANSA, Il Sole 24 Ore"
+  ]
+ ],
+ "evidenza": [
+  "Trump",
+  "Quota 64",
+  "Meloni",
+  "Pd sotto il 20%",
+  "Aula domenica"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "px19109604.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf30147234.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf20407406.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf30800585.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf16133374.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}
