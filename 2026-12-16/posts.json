@@ -1,0 +1,300 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 471525588,
+  "uuid": "2085385527316728565",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=2085385527316728565",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-16T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 471525608,
+  "uuid": "3514024700830306185",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=3514024700830306185",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/cover.jpg",
+   "text": "Trump dopo il G20: «Zelensky non vuole un accordo». Poi bonus 300 euro over 75, dl sicurezza legge, G20 senza Ucraina e sondaggio Youtrend. #mezzominuto #notizie #politica #zelensky #manovra #pensioni #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-16T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Trump-Zelensky, bonus over 75 e dl sicurezza: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 471525635,
+  "uuid": "-8178146417495030198",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-8178146417495030198",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di oggi in 7 slide: Trump su Zelensky, manovra e over 75, decreto sicurezza, G20 di Miami, sondaggio Youtrend. Sfoglia 👉 #mezzominuto #notizie #politica #zelensky #manovra #pensioni #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-16T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Trump-Zelensky, bonus over 75 e dl sicurezza: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 471525654,
+  "uuid": "9073346548658163184",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=9073346548658163184",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/cover.jpg",
+   "text": "Trump dopo il G20 di Miami: «Zelensky non vuole un accordo».\n\nLe notizie di mercoledì 16 dicembre 2026:\n1. Trump: «Zelensky non vuole un accordo». Zelensky si è detto pronto a farsi da parte per la pace (ANSA, AGI, Euronews)\n2. Manovra: 300 euro per le spese sanitarie agli over 75, accreditati sulla pensione (Sky TG24, Il Messaggero)\n3. Decreto sicurezza è legge: il Senato conferma la fiducia con 106 sì (ANSA, Notizie.it)\n4. G20 di Miami: l’Ucraina non è menzionata nella dichiarazione finale, firmata anche dalla Russia (Agenzia Nova, Quotidiano Nazionale)\n5. Sondaggio Youtrend per Sky TG24: giudizio negativo sul governo per il 62%, FdI al 27,9% (Il Fatto Quotidiano, Il Mattino)\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-16T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Trump-Zelensky, bonus over 75 e dl sicurezza: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "Zelensky",
+     "Trump",
+     "manovra",
+     "bonus over 75",
+     "decreto sicurezza",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 471525685,
+  "uuid": "7016072177020061533",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=7016072177020061533",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/cover.jpg",
+   "text": "⏱️ Le 5 notizie di mercoledì 16 dicembre in mezzo minuto.\n\n1. Trump dopo il G20: «Zelensky non vuole un accordo». Zelensky: pronto a farmi da parte per la pace\n2. Manovra: bonus da 300 euro per le spese sanitarie agli over 75, sulla pensione\n3. Il decreto sicurezza è legge: 106 sì alla fiducia al Senato\n4. G20 di Miami: nessuna menzione dell’Ucraina nella dichiarazione finale\n5. Sondaggio Youtrend per Sky TG24: giudizio negativo sul governo per il 62%\n\nSecondo te, quanto è vicina la pace in Ucraina?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #zelensky #manovra #pensioni #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-16T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 471525704,
+  "uuid": "1036442488168531114",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=1036442488168531114",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, quanto è vicina la pace in Ucraina? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Trump: «Zelensky non vuole un accordo»\n2. 300 euro agli over 75\n3. Dl sicurezza è legge\n4. G20, Ucraina fuori dal testo\n5. Youtrend: 62% giudizio negativo\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #zelensky #manovra #pensioni #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-16T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 471525728,
+  "uuid": "-6624944060412899822",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-6624944060412899822",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, quanto è vicina la pace in Ucraina? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-16/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Trump: «Zelensky non vuole un accordo»\n2. 300 euro agli over 75\n3. Dl sicurezza è legge\n4. G20, Ucraina fuori dal testo\n5. Youtrend: 62% giudizio negativo\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #zelensky #manovra #pensioni #sondaggi",
+   "publicationDate": {
+    "dateTime": "2026-12-16T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Trump-Zelensky, bonus over 75 e dl sicurezza: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
