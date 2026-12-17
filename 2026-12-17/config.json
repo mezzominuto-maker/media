@@ -1,0 +1,115 @@
+{
+ "date_label": "Giovedì 17 dicembre",
+ "news": [
+  [
+   "USA",
+   "Epstein: la Camera USA vota contro il veto",
+   "La Camera vota per superare il veto di Trump sulla legge che chiede altri file Epstein. Ora tocca al Senato.",
+   "Fonti: PBS, CBS News, ABC News"
+  ],
+  [
+   "ITALIA",
+   "Armi a Kiev, Salvini frena e Crosetto replica",
+   "Il leader della Lega contrario a nuovi invii prima delle elezioni. Replica del ministro della Difesa.",
+   "Fonti: Quotidiano Nazionale, Il Giornale"
+  ],
+  [
+   "MONDO",
+   "Vertice Ue, confermato il sostegno a Kiev",
+   "A Bruxelles i leader Ue trovano l’accordo sulle conclusioni sull’Ucraina. Presente Zelensky.",
+   "Fonti: Eunews, AgenSIR"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, ancora nessun voto in commissione",
+   "Alla Camera nuovo rinvio della seduta della commissione Bilancio. Corsa contro il tempo prima di Natale.",
+   "Fonti: ANSA, Adnkronos"
+  ],
+  [
+   "SONDAGGI",
+   "Youtrend: il 62% boccia il governo",
+   "Per Sky TG24 giudizio negativo dal 62% degli italiani. Centrosinistra avanti di 3,2 punti.",
+   "Fonti: Il Mattino, Il Fatto Quotidiano"
+  ]
+ ],
+ "evidenza": [
+  "Epstein",
+  "Armi a Kiev",
+  "sostegno a Kiev",
+  "Manovra",
+  "62%"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "px6133588.mp4",
+    1.0,
+    0.3,
+    0.5
+   ],
+   [
+    "px6581274.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px12399499.mp4",
+    1.0,
+    0.6,
+    0.4
+   ],
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px10956356.mp4",
+    1.0,
+    0.4,
+    0.4
+   ],
+   [
+    "px12170078.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf28763701.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf7654579.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}

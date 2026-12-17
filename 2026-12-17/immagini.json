@@ -1,0 +1,87 @@
+[
+ {
+  "titolo": "Epstein: la Camera USA vota contro il veto",
+  "immagini": [
+   {
+    "file": "px6133588.mp4",
+    "tipo": "video:6133588:30",
+    "link": "https://www.pexels.com/video/sunrise-over-united-states-capitol-6133588/",
+    "soggetto": "Campidoglio USA all'alba"
+   },
+   {
+    "file": "px6581274.mp4",
+    "tipo": "video:6581274:24",
+    "link": "https://www.pexels.com/video/street-in-washington-dc-6581274/",
+    "soggetto": "strada di Washington con la cupola del Campidoglio"
+   }
+  ]
+ },
+ {
+  "titolo": "Armi a Kiev, Salvini frena e Crosetto replica",
+  "immagini": [
+   {
+    "file": "px12399499.mp4",
+    "tipo": "video:12399499:24",
+    "link": "https://www.pexels.com/video/ukrainian-flag-on-tower-12399499/",
+    "soggetto": "bandiera ucraina su torre a Kiev, fiume Dnipro"
+   },
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video:13414118:30",
+    "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/",
+    "soggetto": "Kiev dall'alto"
+   }
+  ]
+ },
+ {
+  "titolo": "Vertice Ue, confermato il sostegno a Kiev",
+  "immagini": [
+   {
+    "file": "px10956356.mp4",
+    "tipo": "video:10956356:30",
+    "link": "https://www.pexels.com/video/the-european-union-flag-waving-on-a-pole-10956356/",
+    "soggetto": "bandiera Ue al vento"
+   },
+   {
+    "file": "px12170078.mp4",
+    "tipo": "video:12170078:25",
+    "link": "https://www.pexels.com/video/the-city-of-kyiv-during-sunset-12170078/",
+    "soggetto": "Kiev al tramonto"
+   }
+  ]
+ },
+ {
+  "titolo": "Manovra, ancora nessun voto in commissione",
+  "immagini": [
+   {
+    "file": "pxf28763701.jpg",
+    "tipo": "foto:28763701",
+    "link": "https://www.pexels.com/photo/euro-banknotes-with-financial-documents-and-calculator-28763701/",
+    "soggetto": "banconote in euro e calcolatrice"
+   },
+   {
+    "file": "repo:spiegato/condono/foto/aula.jpg",
+    "tipo": "repo",
+    "link": "Wikimedia Commons",
+    "soggetto": "Aula della Camera"
+   }
+  ]
+ },
+ {
+  "titolo": "Youtrend: il 62% boccia il governo",
+  "immagini": [
+   {
+    "file": "pxf7654579.jpg",
+    "tipo": "foto:7654579",
+    "link": "https://www.pexels.com/photo/business-analytic-and-calculator-on-top-of-the-table-7654579/",
+    "soggetto": "grafici e dati su carta"
+   },
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "repo",
+    "link": "Wikimedia Commons",
+    "soggetto": "Montecitorio di notte"
+   }
+  ]
+ }
+]
