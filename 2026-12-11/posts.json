@@ -1,0 +1,300 @@
+[
+ {
+  "etichetta": "b) Storia Instagram + Facebook",
+  "orario": "19:30",
+  "id": 464244255,
+  "uuid": "-6821441841976423634",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-6821441841976423634",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-11T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c) TikTok video",
+  "orario": "19:30",
+  "id": 464244273,
+  "uuid": "-5334447878231668315",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-5334447878231668315",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/cover.jpg",
+   "text": "Zaporizhzhia: per Kiev almeno 20 morti nel raid russo su un minibus. Poi shutdown Usa, superbollo, condono e sanzioni Ue. #mezzominuto #notizie #politica #ucraina #shutdown #superbollo #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-11T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Zaporizhzhia, shutdown e superbollo: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d) TikTok carosello",
+  "orario": "19:30",
+  "id": 464244308,
+  "uuid": "8826806848028297332",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=8826806848028297332",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di oggi in 7 slide: Zaporizhzhia, rischio shutdown negli Usa, superbollo e Suv, condono e nuove sanzioni Ue. #mezzominuto #notizie #politica #ucraina #shutdown #superbollo #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-11T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Zaporizhzhia, shutdown e superbollo: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e) YouTube Short",
+  "orario": "19:30",
+  "id": 464244334,
+  "uuid": "1856002624040160400",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=1856002624040160400",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/cover.jpg",
+   "text": "Zaporizhzhia: per le autorità ucraine almeno 20 morti nel raid russo su un minibus.\n\n1. Zaporizhzhia, raid su un minibus – Fonti: ANSA, Tgcom24, Il Fatto Quotidiano\n2. Usa, fondi in scadenza: rischio shutdown – Fonti: NBC News, Washington Post, ANSA\n3. Superbollo, verso l’esenzione per i Suv – Fonti: ANSA, Sky TG24, Il Giornale\n4. Condono, stretta sui condannati per mafia – Fonti: ANSA, Sky TG24, Milano Finanza\n5. Ue, via libera al 22° pacchetto di sanzioni – Fonti: ANSA, L’Indipendente, Leggo\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-11T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Zaporizhzhia, shutdown e superbollo: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "zaporizhzhia",
+     "shutdown",
+     "superbollo",
+     "condono",
+     "sanzioni",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f) Reel Instagram",
+  "orario": "19:30",
+  "id": 464244356,
+  "uuid": "809048456428930919",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=809048456428930919",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/cover.jpg",
+   "text": "⏱️ Le 5 notizie di venerdì 11 dicembre in mezzo minuto.\n\n1. Zaporizhzhia: per le autorità ucraine almeno 20 morti nel raid russo su un minibus\n2. Usa: fondi federali in scadenza, Senato al voto per evitare lo shutdown\n3. Manovra: verso l’esenzione dal superbollo per molti Suv (soglia a 200 kW)\n4. Condono: per l’ANSA il silenzio-assenso non varrebbe per i condannati per mafia\n5. Ue: via libera dei 27 al 22° pacchetto di sanzioni contro la Russia\n\nSecondo te la diplomazia può fermare la guerra in Ucraina?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #ucraina #shutdown #superbollo #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-11T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g) Carosello Facebook",
+  "orario": "20:00",
+  "id": 464244378,
+  "uuid": "4446160739032189973",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=4446160739032189973",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te la diplomazia può fermare la guerra in Ucraina? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Zaporizhzhia, raid su minibus\n2. Usa, rischio shutdown\n3. Superbollo, verso esenzione Suv\n4. Condono, stretta su condannati per mafia\n5. Ue, nuove sanzioni a Mosca\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #shutdown #superbollo #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-11T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h) Reel Facebook",
+  "orario": "19:30",
+  "id": 464244395,
+  "uuid": "7785915682750744408",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=7785915682750744408",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te la diplomazia può fermare la guerra in Ucraina? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-11/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Zaporizhzhia, raid su minibus\n2. Usa, rischio shutdown\n3. Superbollo, verso esenzione Suv\n4. Condono, stretta su condannati per mafia\n5. Ue, nuove sanzioni a Mosca\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #shutdown #superbollo #manovra",
+   "publicationDate": {
+    "dateTime": "2026-12-11T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Zaporizhzhia, shutdown e superbollo: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
