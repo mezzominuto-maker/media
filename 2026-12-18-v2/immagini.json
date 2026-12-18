@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "pxf13727887.jpg",
+    "tipo": "foto",
+    "id": "foto:13727887",
+    "link": "https://www.pexels.com/photo/13727887/",
+    "descrizione": "cupola del Campidoglio di Washington (sede del Congresso)"
+   },
+   {
+    "file": "px6133588.mp4",
+    "tipo": "video",
+    "id": "video:6133588:30",
+    "link": "https://www.pexels.com/video/sunrise-over-united-states-capitol-6133588/",
+    "descrizione": "Campidoglio di Washington all'alba"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "px8441048.mp4",
+    "tipo": "video",
+    "id": "video:8441048:30",
+    "link": "https://www.pexels.com/video/8441048/",
+    "descrizione": "case di un paese italiano in collina (condono edilizio)"
+   },
+   {
+    "file": "pxf5511097.jpg",
+    "tipo": "foto",
+    "id": "foto:5511097",
+    "link": "https://www.pexels.com/photo/5511097/",
+    "descrizione": "facciata con ponteggi (lavori edilizi)"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "pxf22046935.jpg",
+    "tipo": "foto",
+    "id": "foto:22046935",
+    "link": "https://www.pexels.com/photo/flag-of-european-columns-between-columns-22046935/",
+    "descrizione": "bandiera Ue tra le colonne del Cinquantenario, Bruxelles"
+   },
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/13414118/",
+    "descrizione": "Kiev vista da drone"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "link": "Wikimedia Commons",
+    "descrizione": "Montecitorio di notte (Parlamento)"
+   },
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "descrizione": "Roma dall'alto al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/aula.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/aula.jpg",
+    "link": "Wikimedia Commons",
+    "descrizione": "Aula della Camera"
+   },
+   {
+    "file": "pxf3762321.jpg",
+    "tipo": "foto",
+    "id": "foto:3762321",
+    "link": "https://www.pexels.com/photo/3762321/",
+    "descrizione": "bandiera italiana sul Vittoriano, Roma"
+   }
+  ]
+ }
+]
