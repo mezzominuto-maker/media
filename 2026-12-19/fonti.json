@@ -1,0 +1,73 @@
+[
+ {
+  "titolo": "Lampedusa, naufragio: almeno 15 morti",
+  "fatti_chiave": [
+   "Gommone contro gli scogli a Cala Maluk, Lampedusa, notte tra 17 e 18 dicembre",
+   "almeno 15 morti: 8 donne e 7 minori (ANSA, Il Post)",
+   "32 sopravvissuti (ANSA, Il Post)",
+   "Procura di Agrigento: fascicolo per naufragio colposo a carico di ignoti",
+   "SCARTATI: età dei bambini (5-10 per ANSA, 5-12 per Il Post); dispersi (uno per Il Post, uno o due per ANSA); primo bilancio Tgcom24 di 14 morti e 6 bambini, poi superato"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
+   "https://www.ilpost.it/2026/12/19/lampedusa-naufragio-ricostruzioni",
+   "https://tg24.sky.it/cronaca/2026/12/18/lampedusa-gommone-migranti-morti",
+   "https://tg24.sky.it/cronaca/2026/12/19/prime-pagine-quotidiani-oggi-19-dicembre"
+  ],
+  "trend": "nessun termine nei primi 25 di Google Trends; apertura di quasi tutti i quotidiani"
+ },
+ {
+  "titolo": "Manovra, sì a Quota 64 in commissione",
+  "fatti_chiave": [
+   "Commissione Bilancio della Camera dà il mandato ai relatori dopo una seduta di 17 ore",
+   "Quota 64 sperimentale dal 2027 (da maggio): 39 anni di contributi per gli uomini, 38 per le donne",
+   "testo in Aula domenica (pomeriggio)",
+   "silenzio-assenso sulle pratiche dei condoni, ritirata la riapertura del 2003",
+   "SCARTATI: taglio Irpef under 30 (non trovato nelle fonti lette); data del voto finale"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "https://www.lapresse.it/politica/2026/12/19/manovra-2027-lavori-terminati-dopo-una-maratona-di-17-ore-tutte-le-novita/"
+  ],
+  "trend": "cedolino pensione gennaio 2027: 20K+ ricerche"
+ },
+ {
+  "titolo": "Golfo, almeno 8 petroliere colpite",
+  "fatti_chiave": [
+   "almeno otto petroliere colpite nelle 24 ore fino a giovedì 17-18 dicembre nel Golfo e nel Golfo dell'Oman",
+   "numero più alto in un giorno dall'inizio della guerra (fine febbraio)",
+   "SCARTATI: prezzo del Brent (una sola fonte); numeri dei Pasdaran non verificati"
+  ],
+  "link": [
+   "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+   "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/"
+  ],
+  "trend": "petrolio: 10K+ ricerche"
+ },
+ {
+  "titolo": "Guantanamo, stop del giudice",
+  "fatti_chiave": [
+   "un giudice federale vieta all'amministrazione di trattenere a Guantanamo i migranti in attesa di espulsione (18 dicembre, ora USA)"
+  ],
+  "link": [
+   "https://www.news4jax.com/news/politics/2026/12/18/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/",
+   "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation",
+   "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Ipsos: FdI al 26,7%, Pd al 18,8%",
+  "fatti_chiave": [
+   "Ipsos Doxa (Pagnoncelli) per il Corriere della Sera",
+   "FdI 26,7, Pd 18,8, M5s 15,4, Futuro Nazionale 7,8, Forza Italia 6,6, Lega 5, Avs 6,2",
+   "SCARTATO: giorno esatto di pubblicazione (18 dicembre per StatoQuotidiano, notizia ANSA del 19): nella grafica solo 'dicembre'"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/politica/2026/12/19/sondaggio-ipsos-fdi-risale-al-267-il-pd-sotto-il-19-e-cala-il-m5s_49ecf938-1722-4616-81f7-afd8fea82d60.html",
+   "https://www.ilfattoquotidiano.it/2026/12/19/sondaggi-politici-fdi-pd-m5s-notizie/8607840/",
+   "https://www.statoquotidiano.it/19/12/2026/sondaggi-politici-fdi-risale-al-267-e-il-pd-scende-sotto-il-19-vannacci-decisivo-per-il-centrodestra"
+  ],
+  "trend": ""
+ }
+]
