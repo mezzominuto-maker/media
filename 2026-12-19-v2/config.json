@@ -1,0 +1,141 @@
+{
+ "date_label": "Sabato 19 dicembre",
+ "news": [
+  [
+   "ITALIA",
+   "Lampedusa, naufragio: almeno 19 morti",
+   "Gommone contro gli scogli: tra le vittime donne e bambini, si cercano dispersi. Sono 32 i sopravvissuti.",
+   "Fonti: ANSA, Euronews"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, sì a Quota 64 in commissione",
+   "Ok della commissione Bilancio della Camera: uscita con 39 anni di contributi, 38 per le donne. Domenica in Aula.",
+   "Fonti: ANSA, LaPresse"
+  ],
+  [
+   "MONDO",
+   "Golfo, almeno 8 petroliere colpite",
+   "Nelle 24 ore fino a giovedì: è il numero più alto in un giorno dall’inizio della guerra.",
+   "Fonti: The National, Al Jazeera"
+  ],
+  [
+   "USA",
+   "Guantanamo, stop del giudice",
+   "Un giudice federale vieta all’amministrazione Trump di trattenere nella base i migranti in attesa di espulsione.",
+   "Fonti: AP, Al Jazeera"
+  ],
+  [
+   "SONDAGGI",
+   "Ipsos: FdI al 26,7%, Pd al 18,8%",
+   "Per il Corriere della Sera: M5s al 15,4%, Futuro Nazionale al 7,8%, Forza Italia al 6,6%.",
+   "Fonti: ANSA, Il Fatto Quotidiano"
+  ]
+ ],
+ "evidenza": [
+  "19 morti",
+  "Quota 64",
+  "8 petroliere",
+  "Guantanamo",
+  "FdI"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "px14641107.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px1879456.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf20407406.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px9654558.mp4",
+    1.0,
+    0.5,
+    0.6
+   ],
+   [
+    "pxf33333666.jpg",
+    0,
+    0.45,
+    0.55
+   ]
+  ],
+  [
+   [
+    "pxf6077326.jpg",
+    0,
+    0.6,
+    0.6
+   ],
+   [
+    "pxf129112.jpg",
+    0,
+    0.5,
+    0.45
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ]
+ ],
+ "sondaggio": {
+  "notizia": 4,
+  "titolo": "SONDAGGIO IPSOS PER CORRIERE DELLA SERA · DICEMBRE",
+  "barre": [
+   [
+    "FdI",
+    26.7
+   ],
+   [
+    "Pd",
+    18.8
+   ],
+   [
+    "M5s",
+    15.4
+   ],
+   [
+    "Futuro Nazionale",
+    7.8
+   ],
+   [
+    "Forza Italia",
+    6.6
+   ]
+  ]
+ }
+}
