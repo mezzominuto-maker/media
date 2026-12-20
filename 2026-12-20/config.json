@@ -1,0 +1,129 @@
+{
+ "date_label": "Domenica 20 dicembre",
+ "news": [
+  [
+   "MONDO",
+   "Papa: “Tacciano davvero le armi”",
+   "All’Angelus Leone XIV accoglie la tregua di Natale tra Russia e Ucraina: sia la via per un cessate il fuoco definitivo.",
+   "Fonti: Vatican News, Il Sole 24 Ore"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, il testo torna in commissione",
+   "Errore tecnico su un emendamento: la legge di bilancio torna in commissione. Voto finale alla Camera previsto martedì.",
+   "Fonti: ANSA, Adnkronos, Il Messaggero"
+  ],
+  [
+   "USA",
+   "Trump: consegnato il rapporto sul voto",
+   "Secondo Trump il rapporto su brogli e interferenze straniere è stato consegnato: per ora è secretato, sarà reso pubblico più avanti.",
+   "Fonti: Reuters, The Hill"
+  ],
+  [
+   "ITALIA",
+   "Toscana, Italia Viva lascia la maggioranza",
+   "Secondo La Nazione, Renzi annuncia l’uscita di Iv dalla maggioranza di campo largo che sostiene Giani.",
+   "Fonti: La Nazione, Il Giornale"
+  ],
+  [
+   "SONDAGGI",
+   "Supermedia: FdI al 27,5%, Pd al 20,2%",
+   "Media AGI/YouTrend del 17 dicembre: Fratelli d’Italia primo partito. Sale la Lega, cala il M5s.",
+   "Fonti: AGI, Il Corriere del Giorno"
+  ]
+ ],
+ "evidenza": [
+  "Tacciano davvero le armi",
+  "torna in commissione",
+  "rapporto sul voto",
+  "Italia Viva",
+  "FdI"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf9301530.jpg",
+    0,
+    0.5,
+    0.6
+   ],
+   [
+    "pxf28428164.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf129112.jpg",
+    0,
+    0.6,
+    0.4
+   ],
+   [
+    "px6133588.mp4",
+    1.0,
+    0.25,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf4015473.jpg",
+    0,
+    0.75,
+    0.5
+   ],
+   [
+    "pxf12834211.jpg",
+    0,
+    0.5,
+    0.4
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ]
+ ],
+ "sondaggio": {
+  "notizia": 4,
+  "titolo": "SUPERMEDIA AGI/YOUTREND · 17 DICEMBRE",
+  "barre": [
+   [
+    "FdI",
+    27.5
+   ],
+   [
+    "Pd",
+    20.2
+   ]
+  ]
+ }
+}
