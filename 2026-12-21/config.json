@@ -1,0 +1,115 @@
+{
+ "date_label": "Lunedì 21 dicembre",
+ "news": [
+  [
+   "USA",
+   "Trump: chip di Taiwan “made in China”",
+   "Trump ha definito “made in China” i chip prodotti a Taiwan. Taipei respinge: sono fatti a Taiwan.",
+   "Fonti: NPR, AP, Focus Taiwan"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, fiducia alla Camera",
+   "Stasera il voto di fiducia sulla legge di bilancio. Voto finale martedì, poi il testo passa al Senato.",
+   "Fonti: ANSA, Sky TG24, Il Sole 24 Ore"
+  ],
+  [
+   "MONDO",
+   "Kiev: 9,85 miliardi in arrivo dall’Ue",
+   "Zelensky: l’Ucraina riceverà 9,85 miliardi di euro dall’Unione europea dalla prossima settimana.",
+   "Fonti: Il Sole 24 Ore, Agenzia Nova"
+  ],
+  [
+   "ITALIA",
+   "Campo largo, vertice sul programma",
+   "Alle 18.30 riunione dei capigruppo sul programma comune. Secondo askanews e QN l’intesa è vicina.",
+   "Fonti: ANSA, Sky TG24, askanews"
+  ],
+  [
+   "ITALIA",
+   "Addio a Carlo Scognamiglio",
+   "Morto a 82 anni l’ex presidente del Senato (1994-96), poi ministro della Difesa.",
+   "Fonti: ANSA, AGI, LaPresse"
+  ]
+ ],
+ "evidenza": [
+  "chip di Taiwan",
+  "fiducia",
+  "9,85 miliardi",
+  "Campo largo",
+  "Scognamiglio"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf16705976.jpg",
+    0,
+    0.5,
+    0.45
+   ],
+   [
+    "px6754820.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf22046935.jpg",
+    0,
+    0.45,
+    0.5
+   ],
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf16133374.jpg",
+    0,
+    0.55,
+    0.4
+   ]
+  ],
+  [
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px20785561.mp4",
+    8.0,
+    0.3,
+    0.5
+   ]
+  ]
+ ]
+}
