@@ -1,0 +1,82 @@
+[
+ [
+  {
+   "file": "pxf32270812.jpg",
+   "tipo": "foto",
+   "id": "foto:32270812",
+   "link": "https://www.pexels.com/photo/the-white-house-on-a-sunny-day-in-washington-dc-32270812/",
+   "soggetto": "Casa Bianca di giorno (la sede della Croce Rossa è accanto)"
+  },
+  {
+   "file": "pxf8181739.jpg",
+   "tipo": "foto",
+   "id": "foto:8181739",
+   "link": "https://www.pexels.com/photo/white-house-in-washington-8181739/",
+   "soggetto": "Casa Bianca dalla cancellata"
+  }
+ ],
+ [
+  {
+   "file": "px20785561.mp4",
+   "tipo": "video",
+   "id": "video:20785561:30",
+   "link": "https://www.pexels.com/video/landmark-capital-italy-park-20785561/",
+   "soggetto": "Roma dall'alto al tramonto"
+  },
+  {
+   "file": "montecitorio.jpg",
+   "tipo": "repo",
+   "id": "repo:strumenti/spiegato/condono/foto/montecitorio.jpg",
+   "link": "Wikimedia Commons",
+   "soggetto": "Montecitorio di notte"
+  }
+ ],
+ [
+  {
+   "file": "aula.jpg",
+   "tipo": "repo",
+   "id": "repo:strumenti/spiegato/condono/foto/aula.jpg",
+   "link": "Wikimedia Commons",
+   "soggetto": "Aula della Camera"
+  },
+  {
+   "file": "pxf33000309.jpg",
+   "tipo": "foto",
+   "id": "foto:33000309",
+   "link": "https://www.pexels.com/photo/euro-banknotes-and-calculator-for-financial-analysis-33000309/",
+   "soggetto": "banconote in euro e calcolatrice"
+  }
+ ],
+ [
+  {
+   "file": "px13414116.mp4",
+   "tipo": "video",
+   "id": "video:13414116:30",
+   "link": "https://www.pexels.com/video/drone-view-of-the-dnieper-river-in-the-city-of-kiev-ukraine-13414116/",
+   "soggetto": "Kiev e il fiume Dnipro dal drone"
+  },
+  {
+   "file": "px13414118.mp4",
+   "tipo": "video",
+   "id": "video:13414118:30",
+   "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/",
+   "soggetto": "Kiev dall'alto"
+  }
+ ],
+ [
+  {
+   "file": "px4840567.mp4",
+   "tipo": "video",
+   "id": "video:4840567:25",
+   "link": "https://www.pexels.com/video/a-time-lapse-of-the-city-of-rome-4840567/",
+   "soggetto": "time-lapse del cielo su Roma"
+  },
+  {
+   "file": "px20785561.mp4",
+   "tipo": "video",
+   "id": "video:20785561:30",
+   "link": "https://www.pexels.com/video/landmark-capital-italy-park-20785561/",
+   "soggetto": "Roma dall'alto (secondo 8)"
+  }
+ ]
+]

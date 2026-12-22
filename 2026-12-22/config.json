@@ -1,0 +1,140 @@
+{
+ "date_label": "Martedì 22 dicembre",
+ "news": [
+  [
+   "USA",
+   "Croce Rossa, sede verso fondazione Trump",
+   "Secondo il Washington Post, accordo da 25 milioni di dollari con la fondazione della biblioteca di Trump.",
+   "Fonti: Washington Post via Reuters, Milano Finanza"
+  ],
+  [
+   "ITALIA",
+   "Campo largo, intesa sul programma",
+   "Accordo nella notte: sostegno all’Ucraina e un contributo a carico dei patrimoni più alti.",
+   "Fonti: ANSA, Sky TG24"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, oggi il voto finale alla Camera",
+   "Dopo la fiducia con 216 sì, il testo passa al Senato per il via libera definitivo.",
+   "Fonti: AGI, Sky TG24"
+  ],
+  [
+   "MONDO",
+   "Ucraina, Kushner avverte l’Europa",
+   "Secondo i media, garanzie Usa a Kiev solo dopo un’intesa sulla sicurezza con la Russia.",
+   "Fonti: Adnkronos, Il Sole 24 Ore"
+  ],
+  [
+   "SONDAGGI",
+   "Swg: FdI al 28,4%, Pd al 20%",
+   "Centrosinistra al 44,6%, centrodestra al 43,6%: un punto di distanza.",
+   "Fonte: Swg per TG La7, 21 dicembre"
+  ]
+ ],
+ "evidenza": [
+  "Croce Rossa",
+  "Campo largo",
+  "voto finale",
+  "Kushner",
+  "28,4%"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf32270812.jpg",
+    0,
+    0.5,
+    0.6
+   ],
+   [
+    "pxf8181739.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "montecitorio.jpg",
+    0,
+    0.5,
+    0.45,
+    {
+     "luce": 1.3
+    }
+   ]
+  ],
+  [
+   [
+    "aula.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf33000309.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px13414116.mp4",
+    1.0,
+    0.4,
+    0.5
+   ],
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px4840567.mp4",
+    1.0,
+    0.5,
+    0.6
+   ],
+   [
+    "px20785561.mp4",
+    8.0,
+    0.5,
+    0.5
+   ]
+  ]
+ ],
+ "sondaggio": {
+  "notizia": 4,
+  "titolo": "SONDAGGIO SWG PER TG LA7 · 21 DICEMBRE",
+  "barre": [
+   [
+    "Centrosinistra",
+    44.6
+   ],
+   [
+    "Centrodestra",
+    43.6
+   ],
+   [
+    "FdI",
+    28.4
+   ],
+   [
+    "Pd",
+    20.0
+   ]
+  ]
+ }
+}
