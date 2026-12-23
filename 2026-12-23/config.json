@@ -1,0 +1,115 @@
+{
+ "date_label": "Mercoledì 23 dicembre",
+ "news": [
+  [
+   "MONDO",
+   "Raid su Kiev, stasera la tregua di Natale",
+   "Attacco russo su Kiev e Zaporizhzhia, ci sono vittime. La tregua scatta alle 22 ora italiana.",
+   "Fonti: ANSA, Euronews, Il Messaggero"
+  ],
+  [
+   "ITALIA",
+   "Campi Flegrei, scossa di magnitudo 4.0",
+   "Sciame sismico in mattinata: la scossa più forte alle 8:22, magnitudo 4.0 secondo l’INGV.",
+   "Fonte: INGV (Osservatorio nazionale terremoti)"
+  ],
+  [
+   "ECONOMIA",
+   "Pensioni, a gennaio la rivalutazione",
+   "Con il cedolino di gennaio scatta l’adeguamento all’inflazione: indice al 3,2%.",
+   "Fonti: La Nuova Sardegna, QuiFinanza"
+  ],
+  [
+   "USA",
+   "Trump: “nessun piano immediato” sull’Iran",
+   "Dopo l’incontro con Eisenkot, che avverte: l’Iran pagherà “un prezzo molto alto” se userà armi chimiche.",
+   "Fonti: Axios, ANSA"
+  ],
+  [
+   "SONDAGGI",
+   "Armi a Kiev, quasi 6 su 10 dicono stop",
+   "Sondaggio Youtrend per Sky TG24: la maggioranza vorrebbe fermare l’invio di armi all’Ucraina.",
+   "Fonti: Sky TG24, La Notizia"
+  ]
+ ],
+ "evidenza": [
+  "Kiev",
+  "Campi Flegrei",
+  "Pensioni",
+  "Iran",
+  "6 su 10"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px12170078.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf4581165.jpg",
+    0,
+    0.4,
+    0.5
+   ],
+   [
+    "pxf17311121.jpg",
+    0,
+    0.65,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf20407406.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf30724356.jpg",
+    0,
+    0.5,
+    0.4
+   ],
+   [
+    "pxf32270812.jpg",
+    0,
+    0.5,
+    0.6
+   ]
+  ],
+  [
+   [
+    "px12399499.mp4",
+    1.0,
+    0.6,
+    0.4
+   ],
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}

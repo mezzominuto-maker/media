@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/",
+    "descrizione": "Kiev dall'alto (drone)"
+   },
+   {
+    "file": "px12170078.mp4",
+    "tipo": "video",
+    "id": "video:12170078:25",
+    "link": "https://www.pexels.com/video/the-city-of-kyiv-during-sunset-12170078/",
+    "descrizione": "Kiev al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "pxf4581165.jpg",
+    "tipo": "foto",
+    "id": "foto:4581165",
+    "link": "https://www.pexels.com/photo/rocks-and-sulfur-on-ground-4581165/",
+    "descrizione": "rocce sulfuree e fumarola (area vulcanica, non l'evento)"
+   },
+   {
+    "file": "pxf17311121.jpg",
+    "tipo": "foto",
+    "id": "foto:17311121",
+    "link": "https://www.pexels.com/photo/aerial-view-of-naples-italy-17311121/",
+    "descrizione": "Napoli dall'alto verso Posillipo (lato dei Campi Flegrei)"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "pxf20407406.jpg",
+    "tipo": "foto",
+    "id": "foto:20407406",
+    "link": "https://www.pexels.com/photo/20407406/",
+    "descrizione": "mani di una persona anziana con monete (pensioni)"
+   },
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "pxf30724356.jpg",
+    "tipo": "foto",
+    "id": "foto:30724356",
+    "link": "https://www.pexels.com/photo/vibrant-night-view-of-milad-tower-tehran-30724356/",
+    "descrizione": "Teheran di notte con la torre Milad"
+   },
+   {
+    "file": "pxf32270812.jpg",
+    "tipo": "foto",
+    "id": "foto:32270812",
+    "link": "https://www.pexels.com/photo/the-white-house-on-a-sunny-day-in-washington-dc-32270812/",
+    "descrizione": "Casa Bianca di giorno"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "px12399499.mp4",
+    "tipo": "video",
+    "id": "video:12399499:24",
+    "link": "https://www.pexels.com/video/ukrainian-flag-on-tower-12399499/",
+    "descrizione": "bandiera ucraina su torre a Kiev, fiume Dnipro"
+   },
+   {
+    "file": "montecitorio.jpg",
+    "tipo": "repo",
+    "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "link": "Wikimedia Commons",
+    "descrizione": "Montecitorio di notte"
+   }
+  ]
+ }
+]
