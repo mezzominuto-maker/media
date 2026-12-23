@@ -1,0 +1,299 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "2026-12-23T19:30:00",
+  "id": 482806009,
+  "uuid": "8964920766825646260",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=8964920766825646260",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "publicationDate": {
+    "dateTime": "2026-12-23T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/video.mp4"
+   ],
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "2026-12-23T19:30:00",
+  "id": 482807102,
+  "uuid": "-8894467441072910712",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-8894467441072910712",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "publicationDate": {
+    "dateTime": "2026-12-23T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/cover.jpg",
+   "text": "Raid russo su Kiev a poche ore dalla tregua di Natale. E poi Campi Flegrei, pensioni, Iran e il sondaggio sulle armi a Kiev ⏱️ 📷 Foto: Pexels, Wikimedia Commons #mezzominuto #notizie #politica #ucraina #campiflegrei #pensioni #iran",
+   "tiktokData": {
+    "title": "Kiev, Campi Flegrei e pensioni: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "2026-12-23T19:30:00",
+  "id": 482807125,
+  "uuid": "-960271385200081114",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-960271385200081114",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "publicationDate": {
+    "dateTime": "2026-12-23T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di oggi in 7 slide: Kiev e la tregua, la scossa ai Campi Flegrei, la rivalutazione delle pensioni, Trump e l’Iran, il sondaggio Youtrend 👉 Scorri ⏱️ #mezzominuto #notizie #politica #ucraina #campiflegrei #pensioni #iran",
+   "tiktokData": {
+    "title": "Kiev, Campi Flegrei e pensioni: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "2026-12-23T19:30:00",
+  "id": 482807156,
+  "uuid": "-7118688143185916063",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-7118688143185916063",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "publicationDate": {
+    "dateTime": "2026-12-23T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/cover.jpg",
+   "text": "Raid russo su Kiev e Zaporizhzhia a poche ore dalla tregua di Natale, che scatta alle 22 ora italiana.\n\n1. Raid su Kiev, stasera la tregua di Natale (Fonti: ANSA, Euronews, Il Messaggero)\n2. Campi Flegrei, scossa di magnitudo 4.0 alle 8:22 (Fonte: INGV)\n3. Pensioni, a gennaio la rivalutazione: indice al 3,2% (Fonti: La Nuova Sardegna, QuiFinanza)\n4. Trump: “nessun piano immediato” sull’Iran dopo l’incontro con Eisenkot (Fonti: Axios, ANSA)\n5. Youtrend per Sky TG24: quasi 6 italiani su 10 vorrebbero fermare l’invio di armi all’Ucraina (Fonti: Sky TG24, La Notizia)\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#shorts #notizie #politica",
+   "youtubeData": {
+    "title": "Kiev, Campi Flegrei e pensioni: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "Kiev",
+     "Campi Flegrei",
+     "pensioni",
+     "Iran",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "2026-12-23T19:30:00",
+  "id": 482807190,
+  "uuid": "1783990598541986429",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=1783990598541986429",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "publicationDate": {
+    "dateTime": "2026-12-23T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/cover.jpg",
+   "text": "⏱️ Le 5 notizie di mercoledì 23 dicembre in mezzo minuto.\n\n1. Raid russo su Kiev e Zaporizhzhia, stasera alle 22 scatta la tregua di Natale\n2. Campi Flegrei, sciame sismico: scossa di magnitudo 4.0 alle 8:22 (INGV)\n3. Pensioni, con il cedolino di gennaio la rivalutazione: indice al 3,2%\n4. Trump dopo l’incontro con Eisenkot: “nessun piano immediato” sull’Iran\n5. Sondaggio Youtrend per Sky TG24: quasi 6 italiani su 10 vorrebbero fermare l’invio di armi all’Ucraina\n\nLa tregua di Natale in Ucraina reggerà? Che ne pensi?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #ucraina #campiflegrei #pensioni #iran",
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "2026-12-23T20:00:00",
+  "id": 482807218,
+  "uuid": "-6294704097080031725",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-6294704097080031725",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "La tregua di Natale in Ucraina reggerà? Che ne pensi? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "publicationDate": {
+    "dateTime": "2026-12-23T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Raid su Kiev prima della tregua\n2. Campi Flegrei, scossa 4.0\n3. Pensioni, rivalutazione al 3,2%\n4. Trump ed Eisenkot sull’Iran\n5. Armi a Kiev, quasi 6 su 10 dicono stop\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #campiflegrei #pensioni #iran",
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "2026-12-23T19:30:00",
+  "id": 482807251,
+  "uuid": "1420811088194390241",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=1420811088194390241",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "La tregua di Natale in Ucraina reggerà? Che ne pensi? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "publicationDate": {
+    "dateTime": "2026-12-23T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-23/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Raid su Kiev prima della tregua\n2. Campi Flegrei, scossa 4.0\n3. Pensioni, rivalutazione al 3,2%\n4. Trump ed Eisenkot sull’Iran\n5. Armi a Kiev, quasi 6 su 10 dicono stop\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #campiflegrei #pensioni #iran",
+   "facebookData": {
+    "type": "REEL",
+    "title": "Kiev, Campi Flegrei e pensioni: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
