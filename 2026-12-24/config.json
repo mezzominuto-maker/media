@@ -1,0 +1,17 @@
+{"date_label": "Giovedì 24 dicembre",
+ "news": [
+["MONDO", "Tregua, Mosca frena sulla proroga", "In vigore la tregua di 48 ore. Zelensky e l’Ue chiedono di estenderla di due settimane, il Cremlino: proroga non discussa.", "Fonti: ANSA, Il Gazzettino, Il Giornale"],
+["ITALIA", "Meloni in Bosnia dai militari italiani", "Visita di Natale al contingente italiano. La premier: “La pace si difende anche con la forza”.", "Fonti: ANSA, Sky TG24, Il Sole 24 Ore"],
+["USA", "Dazi, tregua Usa-Cina fino a luglio 2027", "Washington e Pechino prorogano di sei mesi la tregua commerciale: nuova scadenza il 10 luglio 2027.", "Fonti: AGI, Sky TG24, agenzia Dire"],
+["ECONOMIA", "Manovra, sì della Camera: ora il Senato", "Approvata con 210 sì e 139 no, la legge di bilancio passa al Senato per il via libera definitivo.", "Fonti: ANSA, Fanpage"],
+["ITALIA", "Decreto Ucraina, Cdm convocato il 29", "Il Consiglio dei ministri si riunirà il 29 dicembre: atteso il decreto Ucraina, con il tema delle armi che divide.", "Fonti: ANSA, Euronews"]
+ ],
+ "evidenza": ["Tregua", "Bosnia", "tregua Usa-Cina", "Manovra", "Decreto Ucraina"],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [["px13414118.mp4", 1.0, 0.5, 0.5], ["px10942670.mp4", 1.0, 0.5, 0.5]],
+  [["pxf16190408.jpg", 0, 0.5, 0.6], ["pxf34688802.jpg", 0, 0.45, 0.5]],
+  [["px3840442.mp4", 1.0, 0.45, 0.5], ["pxf32270812.jpg", 0, 0.5, 0.5]],
+  [["repo:spiegato/condono/foto/montecitorio.jpg", 0, 0.5, 0.5], ["px855388.mp4", 1.0, 0.5, 0.5]],
+  [["px20785561.mp4", 1.0, 0.5, 0.5], ["px12399499.mp4", 1.0, 0.5, 0.5]]
+ ]}
