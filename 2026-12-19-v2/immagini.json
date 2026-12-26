@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "px14641107.mp4",
+    "tipo": "video",
+    "id": "video:14641107:60",
+    "link": "https://www.pexels.com/video/14641107/",
+    "descrizione": "onde contro una costa rocciosa (luogo generico, non l'evento)"
+   },
+   {
+    "file": "px1879456.mp4",
+    "tipo": "video",
+    "id": "video:1879456:30",
+    "link": "https://www.pexels.com/video/storm-at-sea-1879456/",
+    "descrizione": "mare grosso sotto cielo grigio"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "pxf20407406.jpg",
+    "tipo": "foto",
+    "id": "foto:20407406",
+    "link": "https://www.pexels.com/photo/20407406/",
+    "descrizione": "mani di una persona anziana con monete (pensioni)"
+   },
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "px9654558.mp4",
+    "tipo": "video",
+    "id": "video:9654558:24",
+    "link": "https://www.pexels.com/video/an-oil-tanker-traveling-across-the-sea-9654558/",
+    "descrizione": "ponte di una petroliera in navigazione"
+   },
+   {
+    "file": "pxf33333666.jpg",
+    "tipo": "foto",
+    "id": "foto:33333666",
+    "link": "https://www.pexels.com/photo/massive-oil-tanker-sailing-on-open-sea-33333666/",
+    "descrizione": "petroliera in mare aperto, bianco e nero"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "pxf6077326.jpg",
+    "tipo": "foto",
+    "id": "foto:6077326",
+    "link": "https://www.pexels.com/photo/brown-wooden-gavel-on-brown-wooden-table-6077326/",
+    "descrizione": "martelletto del giudice"
+   },
+   {
+    "file": "pxf129112.jpg",
+    "tipo": "foto",
+    "id": "foto:129112",
+    "link": "https://www.pexels.com/photo/129112/",
+    "descrizione": "Casa Bianca, Washington"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto",
+    "id": "repo",
+    "link": "Wikimedia Commons",
+    "descrizione": "Montecitorio di notte"
+   },
+   {
+    "file": "repo:spiegato/condono/foto/aula.jpg",
+    "tipo": "foto",
+    "id": "repo",
+    "link": "Wikimedia Commons",
+    "descrizione": "Aula della Camera"
+   }
+  ]
+ }
+]
