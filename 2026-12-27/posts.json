@@ -1,0 +1,300 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 488488101,
+  "uuid": "3905932744726627224",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=3905932744726627224",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 488488142,
+  "uuid": "4242801840375811298",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=4242801840375811298",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/cover.jpg",
+   "text": "Cuba, il Congresso Usa avverte Trump: l’isola “non è una minaccia imminente”. Poi Ucraina, Serbia, manovra e voto fuorisede ⏱️\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #cuba #ucraina #serbia #manovra",
+   "tiktokData": {
+    "title": "Cuba, Ucraina e Serbia: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 488488962,
+  "uuid": "-3874419740776052559",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3874419740776052559",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_07.jpg"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "Le 5 notizie di domenica 27 dicembre: Cuba e Congresso Usa, raid in Ucraina, voto in Serbia, manovra al Senato e voto fuorisede. Scorri 👉\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #cuba #ucraina #serbia #manovra",
+   "tiktokData": {
+    "title": "Cuba, Ucraina e Serbia: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 488488994,
+  "uuid": "-2521372243717898116",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-2521372243717898116",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/cover.jpg",
+   "text": "Il Congresso Usa mette in guardia Trump su Cuba: l’isola “non è una minaccia imminente”.\n\nLe 5 notizie di oggi:\n1. Cuba, il Congresso Usa avverte Trump: l’isola “non è una minaccia imminente”\n2. Ucraina, nuovi raid russi: blackout a Kiev\n3. Serbia al voto per il presidente\n4. Manovra, ultimo passaggio al Senato: voto atteso il 29\n5. Voto fuorisede, verso una finestra per la revoca\n\nFonti: ANSA, Il Sole 24 Ore, Adnkronos, Il Fatto Quotidiano, AGI, Open, Tgcom24\n📷 Foto: Pexels, Wikimedia Commons\n\n#shorts #notizie #politica",
+   "youtubeData": {
+    "title": "Cuba, Ucraina e Serbia: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "cuba",
+     "ucraina",
+     "serbia",
+     "manovra",
+     "voto fuorisede",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 488489025,
+  "uuid": "-4827947614356092292",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-4827947614356092292",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/cover.jpg",
+   "text": "⏱️ Le 5 notizie di domenica 27 dicembre in mezzo minuto.\n\n1. Cuba, il Congresso Usa avverte Trump: l’isola “non è una minaccia imminente”\n2. Ucraina, nuovi raid russi: blackout a Kiev\n3. Serbia al voto per il presidente\n4. Manovra, ultimo passaggio al Senato: voto atteso il 29\n5. Voto fuorisede, verso una finestra per la revoca\n\nCosa pensi delle tensioni tra Stati Uniti e Cuba?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #cuba #ucraina #serbia #manovra",
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 488489049,
+  "uuid": "-1143829713449694116",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-1143829713449694116",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Cosa pensi delle tensioni tra Stati Uniti e Cuba? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/slide_07.jpg"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Cuba, il Congresso avverte Trump\n2. Ucraina, nuovi raid russi\n3. Serbia al voto per il presidente\n4. Manovra, ultimo passaggio al Senato\n5. Voto fuorisede, verso la revoca\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #cuba #ucraina #serbia #manovra",
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 488489075,
+  "uuid": "-1859450576672765352",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-1859450576672765352",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Cosa pensi delle tensioni tra Stati Uniti e Cuba? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-27/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Cuba, il Congresso avverte Trump\n2. Ucraina, nuovi raid russi\n3. Serbia al voto per il presidente\n4. Manovra, ultimo passaggio al Senato\n5. Voto fuorisede, verso la revoca\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #cuba #ucraina #serbia #manovra",
+   "facebookData": {
+    "type": "REEL",
+    "title": "Cuba, Ucraina e Serbia: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
