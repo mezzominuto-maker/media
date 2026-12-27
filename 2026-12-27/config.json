@@ -1,0 +1,115 @@
+{
+ "date_label": "Domenica 27 dicembre",
+ "news": [
+  [
+   "USA",
+   "Cuba, il Congresso avverte Trump",
+   "Per il Congresso Usa l’isola “non è una minaccia imminente”. Trump valuterebbe un intervento militare.",
+   "Fonti: ANSA, Il Sole 24 Ore"
+  ],
+  [
+   "MONDO",
+   "Ucraina, nuovi raid russi",
+   "Quattro morti a Kharkiv e blackout a Kiev. Putin dice di sperare che la pace arrivi presto.",
+   "Fonti: Adnkronos, Il Fatto Quotidiano"
+  ],
+  [
+   "MONDO",
+   "Serbia al voto per il presidente",
+   "Favorito Saičić, candidato degli studenti. Il partito di Vučić boicotta il voto.",
+   "Fonti: AGI, Open"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, ultimo passaggio al Senato",
+   "Al via l’esame in commissione Bilancio. Il voto definitivo è atteso martedì 29 dicembre.",
+   "Fonti: ANSA, Adnkronos"
+  ],
+  [
+   "ITALIA",
+   "Voto fuorisede, verso la revoca",
+   "In arrivo una finestra per revocare la domanda di voto fuorisede, se ci sarà l’election day.",
+   "Fonti: ANSA, Tgcom24"
+  ]
+ ],
+ "evidenza": [
+  "Cuba",
+  "Ucraina",
+  "Serbia",
+  "Senato",
+  "fuorisede"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "px4609780.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px6133588.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px12170078.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf31034612.jpg",
+    0,
+    0.55,
+    0.5
+   ],
+   [
+    "px5764858.mp4",
+    1.0,
+    0.5,
+    0.6
+   ]
+  ],
+  [
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}
