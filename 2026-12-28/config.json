@@ -1,0 +1,115 @@
+{
+ "date_label": "Lunedì 28 dicembre",
+ "news": [
+  [
+   "USA",
+   "Gli Usa attaccano Cuba",
+   "Trump: colpita una struttura militare all’Avana. Cuba denuncia una violazione del diritto internazionale.",
+   "Fonti: Tgcom24, Al Jazeera, Sky TG24"
+  ],
+  [
+   "ITALIA",
+   "Cuba, riunione alla Farnesina",
+   "Tajani: “Non abbiamo bisogno di un’altra guerra”. Sull’isola circa 600 italiani, nessuna notizia preoccupante.",
+   "Fonti: ANSA, Quotidiano Nazionale"
+  ],
+  [
+   "MONDO",
+   "Lavrov: avanti fino a un accordo",
+   "Per Mosca le operazioni militari continuano finché non c’è un’intesa. Tre morti in un raid a Zaporizhzhia.",
+   "Fonti: Sky TG24, il Giornale"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra, voto finale atteso domani",
+   "Oggi la discussione nell’Aula del Senato. Il governo dovrebbe porre la fiducia, poi il voto definitivo.",
+   "Fonti: ANSA, Italia chiama Italia"
+  ],
+  [
+   "MONDO",
+   "Serbia, Saičić eletto presidente",
+   "Il candidato della Lista studentesca vince le presidenziali con oltre l’80% dei voti.",
+   "Fonti: ANSA, Tgcom24"
+  ]
+ ],
+ "evidenza": [
+  "Cuba",
+  "Farnesina",
+  "Lavrov",
+  "Manovra",
+  "Saičić"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf11609182.jpg",
+    0,
+    0.45,
+    0.5
+   ],
+   [
+    "pxf11739751.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf16133374.jpg",
+    0,
+    0.6,
+    0.5
+   ],
+   [
+    "pxf3762321.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px11356691.mp4",
+    1.0,
+    0.6,
+    0.5
+   ],
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf31034612.jpg",
+    0,
+    0.55,
+    0.5
+   ],
+   [
+    "px5764858.mp4",
+    1.0,
+    0.5,
+    0.6
+   ]
+  ]
+ ]
+}

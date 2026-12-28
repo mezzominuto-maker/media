@@ -1,0 +1,75 @@
+[
+ {
+  "titolo": "Gli Usa attaccano Cuba",
+  "fatti_chiave": [
+   "28/12/2026: Trump annuncia un 'attacco di precisione' contro Cuba (Truth, via Tgcom24 e Sky TG24)",
+   "Trump: distrutta una struttura militare e il cantiere navale nel porto dell'Avana (Tgcom24, Al Jazeera)",
+   "Ministero della Comunicazione cubano: 'This aggression violates international law' (Al Jazeera); Díaz-Canel: colpita una struttura delle FAR, un ferito (Al Jazeera)",
+   "SCARTATI: tipo di obiettivo (struttura militare / cantiere / 4 magazzini / base droni: versioni diverse), ora dell'attacco (dati incoerenti), numero di feriti (una sola fonte, parte cubana), reazione ONU (non trovata nelle fonti lette)"
+  ],
+  "link": [
+   "https://www.tgcom24.mediaset.it/mondo/trump-usa-lanciato-attacco-contro-cuba_120599620-202602k.shtml",
+   "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "https://tg24.sky.it/mondo/video/2026/12/28/trump-attacco-di-precisione-degli-usa-contro-cuba-1150076",
+   "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+  ],
+  "trend": "dato non disponibile (Google Trends ha restituito una copia vecchia)"
+ },
+ {
+  "titolo": "Cuba, riunione alla Farnesina",
+  "fatti_chiave": [
+   "Tajani convoca una riunione alla Farnesina (ANSA, QN, LaC News24)",
+   "Citazione Tajani: 'non abbiamo bisogno di un'altra guerra' (ANSA)",
+   "Tajani: 'circa 600 italiani' sull'isola, nessuna notizia preoccupante (ANSA, LaC News24, Unione Sarda)",
+   "SCARTATI: numero esatto di italiani (Farnesina: 'alcune centinaia' + 'alcune decine di turisti'); dichiarazioni delle opposizioni non inserite per spazio"
+  ],
+  "link": [
+   "https://ansa.it/sito/notizie/politica/2026/12/28/tajani-convoca-una-riunione-su-cuba-schlein-il-governo-condanni-lattacco-usa_c7652dba-7837-4c32-802e-f72513026926.html",
+   "https://www.quotidiano.net/politica/guerra-usa-a-cuba-tajani-convoca-lunita-di-crisi-speriamo-non-ci-sia-unescalation-df3f3436",
+   "https://www.lacnews24.it/italia-mondo/cuba-attaccata-dagli-usa-tajani-convoca-riunione-alla-farnesina-circa-600-italiani-sullisola-nessuna-notizia-preoccupante-fs5iuubl"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Lavrov: avanti fino a un accordo",
+  "fatti_chiave": [
+   "Lavrov (Tass): le operazioni militari continueranno fino al raggiungimento di un accordo (Sky TG24, il Giornale)",
+   "Tre morti nella notte in un raid russo a Zaporizhzhia (Sky TG24, il Giornale)",
+   "SCARTATI: bilancio di 13 vittime a Kiev (prime pagine) in contrasto con 'nessun morto a Kiev nella notte' (Sky live); missile in Finlandia (solo titoli)"
+  ],
+  "link": [
+   "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.ilgiornale.it/diretta/guerra/ucraina-raid-russi-nella-notte-tre-morti-a-zaporizhzhia-droni-su-kiev-lavrov-le-operazioni-militari-continueranno/"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Manovra, voto finale atteso domani",
+  "fatti_chiave": [
+   "28/12 ore 15: discussione generale nell'Aula del Senato (ANSA, Italia chiama Italia, notizie.it)",
+   "Fiducia attesa e voto finale previsto martedì 29 dicembre (ANSA, Italia chiama Italia)",
+   "SCARTATI: orario esatto di fiducia e voto finale (calendari diversi); totale 26 miliardi (una sola fonte); possibile slittamento al 30 (solo notizie.it)"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/politica/2026/12/28/ripartono-i-lavori-in-commissione-al-senato-la-manovra-in-aula-alle-15_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
+   "https://www.italiachiamaitalia.it/manovra-2027-oggi-in-senato-domani-il-voto-definitivo-sulla-fiducia/",
+   "https://www.notizie.it/manovra-2027-via-libera-commissione-bilancio-testo-arriva-aula-senato/"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Serbia, Saičić eletto presidente",
+  "fatti_chiave": [
+   "Radomir Saičić, candidato della Lista studentesca, eletto presidente della Serbia (ANSA, Tgcom24, Sky TG24, Domani)",
+   "Oltre l'80% dei voti (83,7% per Tgcom24/Domani/Messaggero, 84,7% per Sky TG24)",
+   "SCARTATI: percentuale esatta (83,7 vs 84,7); affluenza 33,2% (una sola fonte)"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+   "https://www.tgcom24.mediaset.it/mondo/serbia-saicic-eletto-presidente_120590469-202602k.shtml",
+   "https://tg24.sky.it/mondo/2026/12/27/risultati-elezioni-serbia-2026",
+   "https://www.editorialedomani.it/politica/mondo/elezioni-serbia-vittoria-presidenziali-risultati-affluenza-cco3k9go"
+  ],
+  "trend": ""
+ }
+]
