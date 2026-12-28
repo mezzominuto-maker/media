@@ -1,0 +1,300 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 490426722,
+  "uuid": "-4141584155141257001",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-4141584155141257001",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-28T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 490426761,
+  "uuid": "3005224839100976442",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=3005224839100976442",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/cover.jpg",
+   "text": "Gli Usa attaccano Cuba: per Trump colpita una struttura militare all’Avana. Poi Farnesina, Lavrov, manovra e Serbia. ⏱️\n\n#mezzominuto #notizie #politica #cuba #trump #manovra #serbia",
+   "publicationDate": {
+    "dateTime": "2026-12-28T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Attacco Usa a Cuba, Farnesina e Ucraina: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 490426834,
+  "uuid": "-4581599829685157750",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-4581599829685157750",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di lunedì 28 dicembre in 7 slide: Cuba, Farnesina, Ucraina, manovra al Senato e Serbia. Scorri 👉\n\n#mezzominuto #notizie #politica #cuba #trump #manovra #serbia",
+   "publicationDate": {
+    "dateTime": "2026-12-28T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Attacco Usa a Cuba, Farnesina e Ucraina: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 490426863,
+  "uuid": "-212669274109818065",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-212669274109818065",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/cover.jpg",
+   "text": "Gli Stati Uniti attaccano Cuba: per Trump colpita una struttura militare all’Avana.\n\n1. Gli Usa attaccano Cuba (Fonti: Tgcom24, Al Jazeera, Sky TG24)\n2. Cuba, riunione alla Farnesina. Tajani: “Non abbiamo bisogno di un’altra guerra” (Fonti: ANSA, Quotidiano Nazionale)\n3. Ucraina, Lavrov: le operazioni militari continuano fino a un accordo (Fonti: Sky TG24, il Giornale)\n4. Manovra al Senato: voto finale atteso domani (Fonti: ANSA, Italia chiama Italia)\n5. Serbia, Saičić eletto presidente (Fonti: ANSA, Tgcom24)\n\n📷 Foto e video: Pexels\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-28T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Attacco Usa a Cuba, Farnesina e Ucraina: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "Cuba",
+     "Trump",
+     "Tajani",
+     "manovra",
+     "Serbia",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 490426902,
+  "uuid": "4462853375538777793",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=4462853375538777793",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/cover.jpg",
+   "text": "⏱️ Le 5 notizie di lunedì 28 dicembre in mezzo minuto.\n\n1. Gli Usa attaccano Cuba: per Trump colpita una struttura militare all’Avana\n2. Cuba, riunione alla Farnesina. Tajani: “Non abbiamo bisogno di un’altra guerra”\n3. Ucraina, Lavrov: le operazioni militari continuano fino a un accordo\n4. Manovra al Senato: voto finale atteso domani\n5. Serbia, Saičić eletto presidente\n\nSecondo te, cosa succederà ora tra Usa e Cuba?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #cuba #trump #manovra #serbia",
+   "publicationDate": {
+    "dateTime": "2026-12-28T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 490426931,
+  "uuid": "-7455130394342568539",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-7455130394342568539",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, cosa succederà ora tra Usa e Cuba? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Gli Usa attaccano Cuba\n2. Cuba, riunione alla Farnesina\n3. Lavrov: avanti fino a un accordo\n4. Manovra, voto finale atteso domani\n5. Serbia, Saičić eletto presidente\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #cuba #trump #manovra #serbia",
+   "publicationDate": {
+    "dateTime": "2026-12-28T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 490426959,
+  "uuid": "-3821844584111781641",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-3821844584111781641",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, cosa succederà ora tra Usa e Cuba? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/44dab6f50facd9e4ca5baa7ba15abb4c25de71ba/2026-12-28/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Gli Usa attaccano Cuba\n2. Cuba, riunione alla Farnesina\n3. Lavrov: avanti fino a un accordo\n4. Manovra, voto finale atteso domani\n5. Serbia, Saičić eletto presidente\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #cuba #trump #manovra #serbia",
+   "publicationDate": {
+    "dateTime": "2026-12-28T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Attacco Usa a Cuba, Farnesina e Ucraina: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
