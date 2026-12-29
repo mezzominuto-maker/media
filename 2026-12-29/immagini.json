@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   },
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "descrizione": "Roma dall'alto al tramonto (città del Senato)"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "px6133588.mp4",
+    "tipo": "video",
+    "id": "video:6133588:30",
+    "link": "https://www.pexels.com/video/sunrise-over-united-states-capitol-6133588/",
+    "descrizione": "Campidoglio di Washington all'alba"
+   },
+   {
+    "file": "pxf32270812.jpg",
+    "tipo": "foto",
+    "id": "foto:32270812",
+    "link": "https://www.pexels.com/photo/32270812/",
+    "descrizione": "Casa Bianca di giorno"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "pxf39433260.jpg",
+    "tipo": "foto",
+    "id": "foto:39433260",
+    "link": "https://www.pexels.com/photo/new-york-city-skyline-featuring-united-nations-hq-39433260/",
+    "descrizione": "skyline di New York con il Palazzo di vetro dell'Onu"
+   },
+   {
+    "file": "pxf7610412.jpg",
+    "tipo": "foto",
+    "id": "foto:7610412",
+    "link": "https://www.pexels.com/photo/architecture-flat-block-of-flats-7610412/",
+    "descrizione": "sede dell'Onu sotto il cielo azzurro"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/victor-emmanuel-ii-monument-and-the-italian-flag-rome-italy-16133374/",
+    "descrizione": "Vittoriano con bandiera italiana, Roma"
+   },
+   {
+    "file": "px12399499.mp4",
+    "tipo": "video",
+    "id": "video:12399499:24",
+    "link": "https://www.pexels.com/video/ukrainian-flag-on-tower-12399499/",
+    "descrizione": "bandiera ucraina su torre a Kiev"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/",
+    "descrizione": "Kiev dall'alto (drone)"
+   },
+   {
+    "file": "px12170078.mp4",
+    "tipo": "video",
+    "id": "video:12170078:25",
+    "link": "https://www.pexels.com/video/the-city-of-kyiv-during-sunset-12170078/",
+    "descrizione": "Kiev al tramonto"
+   }
+  ]
+ }
+]
