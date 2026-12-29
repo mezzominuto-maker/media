@@ -1,0 +1,299 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 492500763,
+  "uuid": "7473347934022615105",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=7473347934022615105",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-29T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 492500789,
+  "uuid": "2696985036026826474",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=2696985036026826474",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/cover.jpg",
+   "text": "La manovra è legge: sì definitivo del Senato con 107 voti a favore. Poi Cuba, Onu, decreto Ucraina e scambio di prigionieri. ⏱️\n\n#mezzominuto #notizie #politica #manovra #cuba #ucraina #onu",
+   "publicationDate": {
+    "dateTime": "2026-12-29T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Manovra, Cuba e Ucraina: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 492500854,
+  "uuid": "6441095362811610155",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=6441095362811610155",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie di oggi in 7 slide: dalla manovra approvata al sondaggio sugli americani e Cuba. Scorri 👉\n\n#mezzominuto #notizie #politica #manovra #cuba #ucraina #onu",
+   "publicationDate": {
+    "dateTime": "2026-12-29T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Manovra, Cuba e Ucraina: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 492500883,
+  "uuid": "-1952370691762273781",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-1952370691762273781",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/cover.jpg",
+   "text": "La manovra 2027 è legge: via libera definitivo del Senato con 107 sì e 60 no.\n\n1. La manovra è legge: sì definitivo del Senato con 107 voti a favore e 60 contrari (Fonti: Tgcom24, Fanpage, QdS)\n2. Cuba, sondaggio Washington Post: la maggioranza degli americani è contraria agli attacchi Usa (Fonti: Washington Post, The Hill)\n3. Cuba, riunione d’urgenza del Consiglio di sicurezza Onu (Fonti: ANSA, Quotidiano Nazionale)\n4. Ucraina, sì del Cdm al decreto: aiuti a Kiev prorogati fino a fine 2027 (Fonti: ANSA, Italpress, Sky TG24)\n5. Kiev e Mosca annunciano uno scambio di 700 prigionieri per parte (Fonti: ANSA, Giornale di Sicilia)\n\n📷 Foto e video: Pexels\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-29T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Manovra, Cuba e Ucraina: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "manovra",
+     "cuba",
+     "onu",
+     "ucraina",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 492500915,
+  "uuid": "5070906797103464474",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=5070906797103464474",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/cover.jpg",
+   "text": "⏱️ Le 5 notizie di martedì 29 dicembre in mezzo minuto.\n\n1. La manovra è legge: sì definitivo del Senato con 107 voti a favore e 60 contrari\n2. Cuba, sondaggio Washington Post: la maggioranza degli americani è contraria agli attacchi Usa\n3. Cuba, riunione d’urgenza del Consiglio di sicurezza Onu\n4. Ucraina, sì del Cdm al decreto: aiuti a Kiev prorogati fino a fine 2027\n5. Kiev e Mosca annunciano uno scambio di 700 prigionieri per parte\n\nSecondo te, cosa cambierà con la nuova manovra?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n#mezzominuto #notizie #politica #manovra #cuba #ucraina #onu",
+   "publicationDate": {
+    "dateTime": "2026-12-29T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 492500931,
+  "uuid": "8150396513662943246",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=8150396513662943246",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, cosa cambierà con la nuova manovra? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. La manovra è legge\n2. Cuba, americani contrari ai raid\n3. Cuba, riunione d’urgenza all’Onu\n4. Ucraina, sì del Cdm al decreto aiuti\n5. Kiev e Mosca, scambio di prigionieri\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #manovra #cuba #ucraina #onu",
+   "publicationDate": {
+    "dateTime": "2026-12-29T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 492500957,
+  "uuid": "-5711526589768317346",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-5711526589768317346",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te, cosa cambierà con la nuova manovra? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/38d987c4afc8277783a6da76089edb650a90d8e0/2026-12-29/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. La manovra è legge\n2. Cuba, americani contrari ai raid\n3. Cuba, riunione d’urgenza all’Onu\n4. Ucraina, sì del Cdm al decreto aiuti\n5. Kiev e Mosca, scambio di prigionieri\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #manovra #cuba #ucraina #onu",
+   "publicationDate": {
+    "dateTime": "2026-12-29T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Manovra, Cuba e Ucraina: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
