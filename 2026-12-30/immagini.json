@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "pxf11609182.jpg",
+    "tipo": "foto",
+    "id": "foto:11609182",
+    "link": "https://www.pexels.com/photo/11609182/",
+    "descrizione": "Capitolio dell’Avana con auto d’epoca"
+   },
+   {
+    "file": "px4609780.mp4",
+    "tipo": "video",
+    "id": "video:4609780:24",
+    "link": "https://www.pexels.com/video/a-warehouse-at-the-havana-port-in-cuba-4609780/",
+    "descrizione": "porto dell’Avana dal mare"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/13414118/",
+    "descrizione": "Kiev dall’alto (drone)"
+   },
+   {
+    "file": "pxf10240936.jpg",
+    "tipo": "foto",
+    "id": "foto:10240936",
+    "link": "https://www.pexels.com/photo/10240936/",
+    "descrizione": "tralicci dell’elettricità al tramonto (rete elettrica, non l’evento)"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "px11356691.mp4",
+    "tipo": "video",
+    "id": "video:11356691:25",
+    "link": "https://www.pexels.com/video/kremlin-entrance-in-winter-11356691/",
+    "descrizione": "mura e torre del Cremlino d’inverno, Mosca"
+   },
+   {
+    "file": "pxf32270812.jpg",
+    "tipo": "foto",
+    "id": "foto:32270812",
+    "link": "https://www.pexels.com/photo/32270812/",
+    "descrizione": "Casa Bianca di giorno"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "px3840442.mp4",
+    "tipo": "video",
+    "id": "video:3840442:30",
+    "link": "https://www.pexels.com/video/3840442/",
+    "descrizione": "nave portacontainer in porto (commercio, imprese)"
+   },
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto",
+    "id": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "link": "Wikimedia Commons",
+    "descrizione": "Montecitorio di notte"
+   },
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "descrizione": "Roma dall’alto al tramonto"
+   }
+  ]
+ }
+]

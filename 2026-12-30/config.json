@@ -1,0 +1,115 @@
+{
+ "date_label": "Mercoledì 30 dicembre",
+ "news": [
+  [
+   "USA",
+   "Cuba, Trump non esclude nuovi attacchi",
+   "Trump: i colloqui di Rubio con L’Avana vanno bene, ma se serve ci sarà un altro attacco. Pechino avverte.",
+   "Fonti: ANSA, Tgcom24, Il Messaggero"
+  ],
+  [
+   "MONDO",
+   "Ucraina, raid russo prima della tregua",
+   "Secondo Zelensky lanciati circa 55 missili e 350 droni: parti del Paese senza elettricità.",
+   "Fonti: Reuters, ABC News, CNN"
+  ],
+  [
+   "MONDO",
+   "Telefonata Trump-Putin",
+   "Per Trump Putin vuole chiudere la guerra. Il Cremlino: nuovi colloqui ad Abu Dhabi forse già a gennaio.",
+   "Fonti: Reuters, Axios, Today.it"
+  ],
+  [
+   "ECONOMIA",
+   "Istat, imprese più fiduciose",
+   "A dicembre la fiducia delle imprese sale a 95, quella dei consumatori scende a 89,8.",
+   "Fonti: Reuters, Teleborsa, MarketScreener"
+  ],
+  [
+   "ITALIA",
+   "Tajani apre a Calenda e Marattin",
+   "Secondo Il Foglio, il leader di Forza Italia apre a un loro ingresso nel centrodestra.",
+   "Fonti: Il Foglio, QuiFinanza"
+  ]
+ ],
+ "evidenza": [
+  "Cuba",
+  "raid russo",
+  "Trump-Putin",
+  "imprese",
+  "Calenda e Marattin"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "pxf11609182.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px4609780.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf10240936.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px11356691.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "pxf32270812.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px3840442.mp4",
+    1.0,
+    0.45,
+    0.5
+   ],
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ]
+ ]
+}

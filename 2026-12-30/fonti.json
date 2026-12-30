@@ -1,0 +1,76 @@
+[
+ {
+  "titolo": "Cuba, Trump non esclude nuovi attacchi",
+  "fatti_chiave": [
+   "Trump: le discussioni di Rubio con L’Avana vanno bene, ma se serve ci sarà un altro attacco (Tgcom24, ANSA, Il Messaggero, QN)",
+   "Pechino: l’uso della forza rischia di aprire un vaso di Pandora (ANSA, Il Messaggero, QN)",
+   "Contesto: Usa isolati al Consiglio di sicurezza Onu (Il Sole 24 Ore, Adnkronos) — non usato nel testo",
+   "Scartata la frase di Trump sul Congresso (riportata da una sola testata)"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/mondo/2026/12/30/trump-a-cuba-un-altro-attacco-se-serve.-pechino-luso-della-forza-rischia_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html",
+   "https://tgcom24.mediaset.it/mondo/crisi-usa-cuba-ultime-notizie-30-dicembre_120680561-202602k.shtml",
+   "https://www.ilmessaggero.it/mondo/cuba_nuovo_attacco_usa_cosa_sappiamo-9978217.html",
+   "https://www.quotidiano.net/esteri/trump-cuba-armi-iran-oggi-j5vgugjc"
+  ],
+  "trend": "non disponibile (Google Trends non raggiungibile)"
+ },
+ {
+  "titolo": "Ucraina, raid russo prima della tregua",
+  "fatti_chiave": [
+   "Circa 55 missili e 350 droni secondo Zelensky (Reuters via US News e Yahoo)",
+   "Parti dell’Ucraina senza elettricità, prima della tregua di Capodanno (ABC, CNN)"
+  ],
+  "link": [
+   "https://www.usnews.com/news/world/articles/2026-12-30/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says",
+   "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
+   "https://krdo.com/news/national-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
+  ],
+  "trend": "non disponibile"
+ },
+ {
+  "titolo": "Telefonata Trump-Putin",
+  "fatti_chiave": [
+   "Trump ha parlato con Putin di scambio di prigionieri e dice di avere la forte sensazione che Putin voglia finire la guerra (Reuters, Axios, alanews, anews)",
+   "Cremlino: nuovo round di colloqui ad Abu Dhabi possibile già a gennaio (Reuters/Investing, investingLive, Today.it)",
+   "Scartato: numero di prigionieri dello scambio (1.404 = 700 per parte secondo alcune fonti, 350 per parte secondo un’altra) e i 9 americani (una sola fonte)"
+  ],
+  "link": [
+   "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/trump-says-he-speaks-to-putin-about-prisoner-swap-as-russia-pounds-ukraine",
+   "https://axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
+   "https://it.investing.com/news/general-news/ultimoraucraina-telefonata-putintrump-possibilicolloqui-ad-abu-dhabi-a-gennaio-3700698",
+   "https://www.today.it/mondo/ucraina-telefonata-trump-putin-negoziati-abu-dhabi.html",
+   "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/"
+  ],
+  "trend": "non disponibile"
+ },
+ {
+  "titolo": "Istat, imprese più fiduciose",
+  "fatti_chiave": [
+   "Dicembre: fiducia imprese sale a 95 (MarketScreener, Sbircialanotizia, Reuters)",
+   "Fiducia consumatori scende a 89,8 (MarketScreener, Sbircialanotizia; calo confermato da Reuters, Teleborsa)",
+   "Scartato articolo Ore12 con direzione opposta (non coerente con le altre fonti)"
+  ],
+  "link": [
+   "https://it.marketscreener.com/notizie/istat-fiducia-consumatori-dicembre-scende-a-89-8-imprese-sale-a-95-rco-ce7959d8df8ef02d",
+   "https://it.investing.com/news/economic-indicators/italia-fiducia-imprese-sale-a-dicembre-cala-a-sorpresa-tra-consumatori--istat-3700411",
+   "https://www.teleborsa.it/News/2026/12/30/istat-a-dicembre-cala-la-fiducia-consumatori-ma-sale-quella-delle-imprese-51.html",
+   "https://www.sbircialanotizia.it/articoli/2026/12/30/fiducia-consumatori-imprese-istat-dicembre-2026-h9k4v/"
+  ],
+  "trend": "non disponibile"
+ },
+ {
+  "titolo": "Tajani apre a Calenda e Marattin",
+  "fatti_chiave": [
+   "Tajani apre a Marattin e Calenda nel centrodestra (Il Foglio 29/12, QuiFinanza 30/12)",
+   "Il 23/12 Tajani: su Calenda nessun veto, ma un conto è votare insieme, un altro entrare nel centrodestra (AGI, QN) — contesto",
+   "Scartata la replica di Calenda tra virgolette (riportata solo da Il Foglio)"
+  ],
+  "link": [
+   "https://www.ilfoglio.it/politica/2026/12/29/news/tajani-apre-a-marattin-e-calenda-nel-centrodestra-il-leader-di-azione-rilancia-siamo-noi-che-ti-aspettiamo--417864",
+   "https://quifinanza.it/politica/sondaggi-politici-30-dicembre-2026/1029610/",
+   "https://www.agi.it/vista-tv/video/2026-12-23/tajani-su-calenda-nessun-veto-ma-un-conto-e-votare-insieme-un-altro-entrare-nel-centrodestra-40588559/"
+  ],
+  "trend": "non disponibile"
+ }
+]
