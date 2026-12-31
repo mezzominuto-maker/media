@@ -1,0 +1,17 @@
+[
+{"notizia": 1, "immagini": [
+ {"file": "px13414118.mp4", "tipo": "video", "id": "video:13414118:30", "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/", "descrizione": "Kiev dall'alto (drone)"},
+ {"file": "px10942670.mp4", "tipo": "video", "id": "video:10942670:30:v", "link": "https://www.pexels.com/video/building-in-moscow-on-red-square-10942670/", "descrizione": "Piazza Rossa a Mosca con il Museo storico e una torre del Cremlino, sotto la neve"}]},
+{"notizia": 2, "immagini": [
+ {"file": "pxf16190408.jpg", "tipo": "foto", "id": "foto:16190408", "link": "https://www.pexels.com/photo/panoramic-view-of-sarajevo-bosnia-and-herzegovina-16190408/", "descrizione": "panorama di Sarajevo"},
+ {"file": "pxf34688802.jpg", "tipo": "foto", "id": "foto:34688802", "link": "https://www.pexels.com/photo/aerial-view-of-sarajevo-city-skyline-and-skyscrapers-34688802/", "descrizione": "Sarajevo dall'alto con l'Avaz Twist Tower (inquadratura che esclude l'insegna di una banca)"}]},
+{"notizia": 3, "immagini": [
+ {"file": "px3840442.mp4", "tipo": "video", "id": "video:3840442:30", "link": "https://www.pexels.com/video/cargo-container-ships-in-port-3840442/", "descrizione": "nave portacontainer in porto con rimorchiatori (commercio)"},
+ {"file": "pxf32270812.jpg", "tipo": "foto", "id": "foto:32270812", "link": "https://www.pexels.com/photo/32270812/", "descrizione": "Casa Bianca di giorno"}]},
+{"notizia": 4, "immagini": [
+ {"file": "repo:spiegato/condono/foto/montecitorio.jpg", "tipo": "foto", "id": "repo:spiegato/condono/foto/montecitorio.jpg", "link": "Wikimedia Commons", "descrizione": "Montecitorio di notte (Camera)"},
+ {"file": "px855388.mp4", "tipo": "video", "id": "video:855388:25", "link": "https://www.pexels.com/video/855388/", "descrizione": "banconote in euro"}]},
+{"notizia": 5, "immagini": [
+ {"file": "px20785561.mp4", "tipo": "video", "id": "video:20785561:30", "link": "https://www.pexels.com/video/20785561/", "descrizione": "Roma dall'alto al tramonto (sede del governo)"},
+ {"file": "px12399499.mp4", "tipo": "video", "id": "video:12399499:24", "link": "https://www.pexels.com/video/12399499/", "descrizione": "bandiera ucraina su torre a Kiev, fiume Dnipro"}]}
+]
