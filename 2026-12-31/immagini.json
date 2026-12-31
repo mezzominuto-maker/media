@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/",
+    "descrizione": "Kiev dall’alto (drone)"
+   },
+   {
+    "file": "px12170078.mp4",
+    "tipo": "video",
+    "id": "video:12170078:25",
+    "link": "https://www.pexels.com/video/the-city-of-kyiv-during-sunset-12170078/",
+    "descrizione": "Kiev al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "pxf11609182.jpg",
+    "tipo": "foto",
+    "id": "foto:11609182",
+    "link": "https://www.pexels.com/photo/national-capitol-of-cuba-11609182/",
+    "descrizione": "Capitolio dell’Avana con auto d’epoca"
+   },
+   {
+    "file": "px4609780.mp4",
+    "tipo": "video",
+    "id": "video:4609780:24",
+    "link": "https://www.pexels.com/video/a-warehouse-at-the-havana-port-in-cuba-4609780/",
+    "descrizione": "porto dell’Avana dal mare"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "repo:spiegato/condono/foto/montecitorio.jpg",
+    "tipo": "foto",
+    "id": "repo",
+    "link": "Wikimedia Commons",
+    "descrizione": "Montecitorio di notte"
+   },
+   {
+    "file": "repo:spiegato/condono/foto/aula.jpg",
+    "tipo": "foto",
+    "id": "repo",
+    "link": "Wikimedia Commons",
+    "descrizione": "Aula della Camera"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   },
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/landmark-capital-italy-park-20785561/",
+    "descrizione": "Roma dall’alto al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/victor-emmanuel-ii-monument-and-the-italian-flag-rome-italy-16133374/",
+    "descrizione": "Vittoriano con bandiera italiana, Roma"
+   },
+   {
+    "file": "pxf3762321.jpg",
+    "tipo": "foto",
+    "id": "foto:3762321",
+    "link": "https://www.pexels.com/photo/flag-hoisted-on-an-italian-historical-building-3762321/",
+    "descrizione": "bandiera italiana sul Vittoriano"
+   }
+  ]
+ }
+]

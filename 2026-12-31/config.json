@@ -1,0 +1,115 @@
+{
+ "date_label": "Giovedì 31 dicembre",
+ "news": [
+  [
+   "MONDO",
+   "Ucraina, in vigore la tregua di Capodanno",
+   "Annunciata da Trump. Mosca e Kiev hanno completato lo scambio di 1.400 prigionieri in due giorni.",
+   "Fonti: Agenzia Nova, Domani, Adnkronos"
+  ],
+  [
+   "USA",
+   "Cuba nega trattative con gli Usa",
+   "Trump parla di ottime conversazioni, L’Avana smentisce. Gli Usa invitano gli americani a lasciare l’isola.",
+   "Fonti: ANSA, Il Post, Il Giornale"
+  ],
+  [
+   "SONDAGGI",
+   "Supermedia, campo largo avanti",
+   "Nella Supermedia Youtrend-Agi di fine anno il centrosinistra è avanti di circa 3 punti. Vannacci al 6,2%.",
+   "Fonti: Agi, Il Messaggero"
+  ],
+  [
+   "ECONOMIA",
+   "Manovra 2027 in Gazzetta Ufficiale",
+   "La legge di bilancio è stata pubblicata: le misure entrano in vigore dal 1° gennaio.",
+   "Fonti: Agipronews, Agimeg"
+  ],
+  [
+   "ITALIA",
+   "Mattarella, stasera il discorso",
+   "Il messaggio di fine anno del presidente della Repubblica in diretta tv. Tra i temi attesi pace e giovani.",
+   "Fonti: Sky TG24, Open, Il Giornale d’Italia"
+  ]
+ ],
+ "evidenza": [
+  "tregua di Capodanno",
+  "Cuba",
+  "campo largo",
+  "Manovra 2027",
+  "Mattarella"
+ ],
+ "clip_dir": "/tmp/mm/clip",
+ "shots": [
+  [
+   [
+    "px13414118.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px12170078.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf11609182.jpg",
+    0,
+    0.5,
+    0.55
+   ],
+   [
+    "px4609780.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "repo:spiegato/condono/foto/montecitorio.jpg",
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    "repo:spiegato/condono/foto/aula.jpg",
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "px855388.mp4",
+    1.0,
+    0.5,
+    0.5
+   ],
+   [
+    "px20785561.mp4",
+    1.0,
+    0.5,
+    0.5
+   ]
+  ],
+  [
+   [
+    "pxf16133374.jpg",
+    0,
+    0.5,
+    0.45
+   ],
+   [
+    "pxf3762321.jpg",
+    0,
+    0.5,
+    0.4
+   ]
+  ]
+ ]
+}
