@@ -1,0 +1,300 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 496518832,
+  "uuid": "8219830806311946814",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=8219830806311946814",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-31T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 496518902,
+  "uuid": "4666277752759994470",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=4666277752759994470",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/cover.jpg",
+   "text": "Ucraina, in vigore la tregua di Capodanno e completato lo scambio di 1.400 prigionieri. Poi Cuba, la Supermedia, la manovra e il discorso di Mattarella. ⏱️\n📷 Foto: Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #ucraina #cuba #sondaggi #mattarella",
+   "publicationDate": {
+    "dateTime": "2026-12-31T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Ucraina, Cuba e sondaggi: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 496518955,
+  "uuid": "8265078154930572075",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=8265078154930572075",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_07.jpg"
+   ],
+   "text": "Le 5 notizie dell’ultimo giorno del 2026 in 7 immagini: tregua in Ucraina, Cuba e Usa, sondaggi, manovra in Gazzetta e Mattarella. 👉 Scorri\n📷 Foto: Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #ucraina #cuba #sondaggi #mattarella",
+   "publicationDate": {
+    "dateTime": "2026-12-31T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "tiktokData": {
+    "title": "Ucraina, Cuba e sondaggi: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 496518994,
+  "uuid": "7836391113628405394",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=7836391113628405394",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/cover.jpg",
+   "text": "In Ucraina è in vigore la tregua di Capodanno annunciata da Trump.\n\n1. Ucraina, in vigore la tregua di Capodanno: completato lo scambio di 1.400 prigionieri (Agenzia Nova, Domani, Adnkronos)\n2. Cuba nega trattative con gli Usa, che invitano gli americani a lasciare l’isola (ANSA, Il Post, Il Giornale)\n3. Supermedia Youtrend-Agi: centrosinistra avanti di circa 3 punti, Vannacci al 6,2% (Agi, Il Messaggero)\n4. Manovra 2027 in Gazzetta Ufficiale, in vigore dal 1° gennaio (Agipronews, Agimeg)\n5. Mattarella, stasera il discorso di fine anno (Sky TG24, Open, Il Giornale d’Italia)\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#shorts #notizie #politica",
+   "publicationDate": {
+    "dateTime": "2026-12-31T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "youtubeData": {
+    "title": "Ucraina, Cuba e sondaggi: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "ucraina",
+     "tregua di capodanno",
+     "cuba",
+     "sondaggi",
+     "mattarella",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 496519041,
+  "uuid": "1578930754297741343",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=1578930754297741343",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/cover.jpg",
+   "text": "⏱️ Le 5 notizie di giovedì 31 dicembre in mezzo minuto.\n\n1. Ucraina, in vigore la tregua di Capodanno: scambiati 1.400 prigionieri\n2. Cuba nega trattative con gli Usa, che invitano gli americani a partire\n3. Supermedia Youtrend-Agi: centrosinistra avanti di circa 3 punti\n4. Manovra 2027 in Gazzetta Ufficiale, in vigore dal 1° gennaio\n5. Mattarella, stasera il discorso di fine anno\n\nSecondo te la tregua di Capodanno in Ucraina può aprire la strada alla pace?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n📷 Foto: Pexels, Wikimedia Commons\n\n#mezzominuto #notizie #politica #ucraina #cuba #sondaggi #mattarella",
+   "publicationDate": {
+    "dateTime": "2026-12-31T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 496519083,
+  "uuid": "5844194193278976426",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=5844194193278976426",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te la tregua di Capodanno in Ucraina può aprire la strada alla pace? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/slide_07.jpg"
+   ],
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Ucraina, in vigore la tregua di Capodanno\n2. Cuba nega trattative con gli Usa\n3. Supermedia, campo largo avanti\n4. Manovra 2027 in Gazzetta\n5. Mattarella, stasera il discorso\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #cuba #sondaggi #mattarella",
+   "publicationDate": {
+    "dateTime": "2026-12-31T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 496519132,
+  "uuid": "-1214907599877095170",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-1214907599877095170",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Secondo te la tregua di Capodanno in Ucraina può aprire la strada alla pace? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2026-12-31/cover.jpg",
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Ucraina, in vigore la tregua di Capodanno\n2. Cuba nega trattative con gli Usa\n3. Supermedia, campo largo avanti\n4. Manovra 2027 in Gazzetta\n5. Mattarella, stasera il discorso\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #ucraina #cuba #sondaggi #mattarella",
+   "publicationDate": {
+    "dateTime": "2026-12-31T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "facebookData": {
+    "type": "REEL",
+    "title": "Ucraina, Cuba e sondaggi: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
