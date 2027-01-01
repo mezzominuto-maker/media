@@ -1,0 +1,300 @@
+[
+ {
+  "etichetta": "b",
+  "orario": "19:30",
+  "id": 498030373,
+  "uuid": "3739944957033857465",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=3739944957033857465",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    },
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/video.mp4"
+   ],
+   "publicationDate": {
+    "dateTime": "2027-01-01T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "instagramData": {
+    "type": "STORY"
+   },
+   "facebookData": {
+    "type": "STORY"
+   }
+  }
+ },
+ {
+  "etichetta": "c",
+  "orario": "19:30",
+  "id": 498030407,
+  "uuid": "-5101239374199961462",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=-5101239374199961462",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/cover.jpg",
+   "publicationDate": {
+    "dateTime": "2027-01-01T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "Banche: home banking e app di molti istituti ferme fino al 4 gennaio. Poi Mattarella, rincari, dazi e Iran ⏱️\n\n#mezzominuto #notizie #politica #homebanking #mattarella #rincari2027 #dazi",
+   "tiktokData": {
+    "title": "Home banking fermo, Mattarella e rincari: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false
+   }
+  }
+ },
+ {
+  "etichetta": "d",
+  "orario": "19:30",
+  "id": 498030452,
+  "uuid": "8142414926231326341",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=8142414926231326341",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "tiktok"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_07.jpg"
+   ],
+   "publicationDate": {
+    "dateTime": "2027-01-01T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "Le 5 notizie del 1° gennaio, una per slide 👉 scorri fino alla fine\n\n#mezzominuto #notizie #politica #homebanking #mattarella #rincari2027 #dazi",
+   "tiktokData": {
+    "title": "Home banking fermo, Mattarella e rincari: le notizie di oggi in 30 secondi",
+    "privacyOption": "PUBLIC_TO_EVERYONE",
+    "disableComment": false,
+    "disableDuet": false,
+    "disableStitch": false,
+    "commercialContentThirdParty": false,
+    "commercialContentOwnBrand": false,
+    "autoAddMusic": false,
+    "photoCoverIndex": 0
+   }
+  }
+ },
+ {
+  "etichetta": "e",
+  "orario": "19:30",
+  "id": 498030469,
+  "uuid": "4531024602472662389",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=4531024602472662389",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/cover.jpg",
+   "publicationDate": {
+    "dateTime": "2027-01-01T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "Il consorzio Cse ha sospeso home banking e app di molte banche fino al 4 gennaio per il rischio di attacchi hacker.\n\n1. Banche, app ferme fino al 4 gennaio (ANSA, Sky TG24)\n2. Mattarella contro la “politica delle cannoniere” nel messaggio di fine anno (AGI, Dire)\n3. Rincari 2027: pedaggi +2,1% e sigarette più care (Il Messaggero, Fanpage)\n4. Dazi USA sulle auto canadesi dal 25 al 35% (Al Jazeera, PBS)\n5. Iran, Trump: nulla di imminente su nuovi raid (ANSA, Seoul Economic Daily)\n\n📷 Foto e video: Pexels\n\n#shorts #notizie #politica",
+   "youtubeData": {
+    "title": "Home banking fermo, Mattarella e rincari: le notizie di oggi in 30 secondi",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "home banking",
+     "Mattarella",
+     "rincari 2027",
+     "dazi Canada",
+     "Iran",
+     "notizie",
+     "politica",
+     "attualità",
+     "mezzo minuto"
+    ],
+    "category": "NEWS_POLITICS",
+    "madeForKids": false
+   }
+  }
+ },
+ {
+  "etichetta": "f",
+  "orario": "19:30",
+  "id": 498030500,
+  "uuid": "151102046505615528",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=151102046505615528",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/cover.jpg",
+   "publicationDate": {
+    "dateTime": "2027-01-01T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "⏱️ Le 5 notizie di venerdì 1 gennaio in mezzo minuto.\n\n1. Banche: home banking e app ferme fino al 4 gennaio\n2. Mattarella contro la “politica delle cannoniere”\n3. Rincari 2027: pedaggi +2,1% e sigarette più care\n4. Dazi USA sulle auto canadesi al 35%\n5. Iran, Trump: nessun attacco imminente\n\nSei riuscito a usare l’app della tua banca in questi giorni?\n\nSegui per le notizie di domani 👉 @mezzo.minuto\n\n📷 Foto e video: Pexels\n\n#mezzominuto #notizie #politica #homebanking #mattarella #rincari2027 #dazi",
+   "instagramData": {
+    "type": "REEL",
+    "showReelOnFeed": true
+   }
+  }
+ },
+ {
+  "etichetta": "g",
+  "orario": "20:00",
+  "id": 498030522,
+  "uuid": "4741698692864295407",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=4741698692864295407",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Sei riuscito a usare l’app della tua banca in questi giorni? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_01.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_02.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_03.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_04.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_05.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_06.jpg",
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/slide_07.jpg"
+   ],
+   "publicationDate": {
+    "dateTime": "2027-01-01T20:00:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Banche, app ferme fino al 4/1\n2. Mattarella contro le “cannoniere”\n3. Pedaggi +2,1%\n4. Dazi USA auto canadesi al 35%\n5. Trump: nulla di imminente sull’Iran\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #homebanking #mattarella #rincari2027 #dazi",
+   "facebookData": {
+    "type": "POST"
+   }
+  }
+ },
+ {
+  "etichetta": "h",
+  "orario": "19:30",
+  "id": 498030547,
+  "uuid": "7575685414382423740",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7995542&openWithPostUuid=7575685414382423740",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "descendants": [],
+   "firstCommentText": "Sei riuscito a usare l’app della tua banca in questi giorni? Scrivilo qui sotto 👇",
+   "hasNotReadNotes": false,
+   "mediaAltText": [],
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "providers": [
+    {
+     "network": "facebook"
+    }
+   ],
+   "media": [
+    "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/video.mp4"
+   ],
+   "videoThumbnailUrl": "https://raw.githubusercontent.com/mezzominuto-maker/media/main/2027-01-01/cover.jpg",
+   "publicationDate": {
+    "dateTime": "2027-01-01T19:30:00",
+    "timezone": "Europe/Rome"
+   },
+   "text": "⏱️ Le notizie di oggi in mezzo minuto:\n\n1. Banche, app ferme fino al 4/1\n2. Mattarella contro le “cannoniere”\n3. Pedaggi +2,1%\n4. Dazi USA auto canadesi al 35%\n5. Trump: nulla di imminente sull’Iran\n\n👉 Segui Mezzo Minuto per le notizie di domani.\n\n#mezzominuto #notizie #politica #homebanking #mattarella #rincari2027 #dazi",
+   "facebookData": {
+    "type": "REEL",
+    "title": "Home banking fermo, Mattarella e rincari: le notizie di oggi in 30 secondi"
+   }
+  }
+ }
+]
