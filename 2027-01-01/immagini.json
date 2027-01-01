@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": "Banche, app ferme fino al 4 gennaio",
+  "immagini": [
+   {
+    "file": "px7821646.mp4",
+    "tipo": "video",
+    "id": "video:7821646:30",
+    "link": "https://www.pexels.com/video/man-holding-credit-card-while-using-smartphone-7821646/",
+    "soggetto": "mani con smartphone e carta, app bancaria"
+   },
+   {
+    "file": "pxf5497951.jpg",
+    "tipo": "foto",
+    "id": "foto:5497951",
+    "link": "https://www.pexels.com/photo/person-pressing-keys-of-an-atm-5497951/",
+    "soggetto": "tastiera di un bancomat"
+   }
+  ]
+ },
+ {
+  "notizia": "Mattarella contro le “cannoniere”",
+  "immagini": [
+   {
+    "file": "pxf16133374.jpg",
+    "tipo": "foto",
+    "id": "foto:16133374",
+    "link": "https://www.pexels.com/photo/16133374/",
+    "soggetto": "bandiera italiana sul Vittoriano, Roma"
+   },
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/20785561/",
+    "soggetto": "Roma dall'alto al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": "Rincari 2027: pedaggi +2,1%",
+  "immagini": [
+   {
+    "file": "pxf16310595.jpg",
+    "tipo": "foto",
+    "id": "foto:16310595",
+    "link": "https://www.pexels.com/photo/toll-plaza-on-highway-16310595/",
+    "soggetto": "casello autostradale dall'alto (generico)"
+   },
+   {
+    "file": "pxf5328464.jpg",
+    "tipo": "foto",
+    "id": "foto:5328464",
+    "link": "https://www.pexels.com/photo/a-pack-of-cigarette-on-the-table-5328464/",
+    "soggetto": "pacchetto di sigarette generico"
+   }
+  ]
+ },
+ {
+  "notizia": "Dazi USA sulle auto canadesi al 35%",
+  "immagini": [
+   {
+    "file": "pxf4254904.jpg",
+    "tipo": "foto",
+    "id": "foto:4254904",
+    "link": "https://www.pexels.com/photo/canadian-flag-waving-under-high-rise-towers-4254904/",
+    "soggetto": "bandiera canadese tra i grattacieli"
+   },
+   {
+    "file": "px3864111.mp4",
+    "tipo": "video",
+    "id": "video:3864111:30",
+    "link": "https://www.pexels.com/video/drone-footage-of-motor-vehicles-parked-on-a-storage-lot-3864111/",
+    "soggetto": "auto nuove in un piazzale di stoccaggio, dal drone"
+   }
+  ]
+ },
+ {
+  "notizia": "Iran, Trump: nessun attacco imminente",
+  "immagini": [
+   {
+    "file": "pxf31262146.jpg",
+    "tipo": "foto",
+    "id": "foto:31262146",
+    "link": "https://www.pexels.com/photo/milad-tower-and-tehran-cityscape-with-alborz-mountains-31262146/",
+    "soggetto": "Teheran con la torre Milad e i monti Alborz"
+   },
+   {
+    "file": "pxf32270812.jpg",
+    "tipo": "foto",
+    "id": "foto:32270812",
+    "link": "https://www.pexels.com/photo/32270812/",
+    "soggetto": "Casa Bianca di giorno"
+   }
+  ]
+ }
+]

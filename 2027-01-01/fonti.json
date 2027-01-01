@@ -1,0 +1,75 @@
+[
+ {
+  "titolo": "Banche, app ferme fino al 4 gennaio",
+  "fatti_chiave": [
+   "Il consorzio Cse ha sospeso home banking e app di diverse banche dal 31 dicembre fino al 4 gennaio",
+   "Motivo: prevenzione del rischio di attacchi informatici (ANSA: 'contro gli attacchi hacker')",
+   "SCARTATO: numero di banche/utenti coinvolti (fonti discordanti: 200 istituti, 3,2 milioni di conti, 5 milioni di utenti)",
+   "SCARTATO: se ci sia stato un attacco effettivo (titoli ambigui)"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html",
+   "https://tg24.sky.it/economia/2027/01/01/home-banking-sospeso-perche",
+   "https://quifinanza.it/attualita/banche-cse-stop-conti-online-31-dicembre-4-gennaio/1029782/",
+   "https://www.ilsussidiario.net/news/home-banking-sospeso-e-app-spente-per-rischio-attacco-informatico-fino-a-quando-e-per-quali-banche/3036501/"
+  ],
+  "trend": "attacchi hacker 50K+ (correlate: banche bloccate, home banking)"
+ },
+ {
+  "titolo": "Mattarella contro le “cannoniere”",
+  "fatti_chiave": [
+   "Messaggio di fine anno del 31/12/2026",
+   "Critica al ritorno alla 'politica delle cannoniere' e a nuove forme di colonialismo (AGI, Dire, Il Fatto, Adnkronos, Open)",
+   "SCARTATO: citazioni testuali lunghe (non verificate su testo integrale), dati sugli ascolti"
+  ],
+  "link": [
+   "https://www.agi.it/politica/news/2026-12-31/mattarella-messaggio-fine-anno-40756859/",
+   "https://www.dire.it/31-12-2026/1304328-mattarella-non-dimenticare-chi-e-in-difficolta-economica-o-costretto-a-rimandare-le-cure/",
+   "https://www.ilfattoquotidiano.it/2026/12/31/mattarella-tornati-indietro-alla-politica-delle-cannoniere-e-nuovo-colonialismo-pace-non-va-confusa-con-vassallaggio/8617183/",
+   "https://www.adnkronos.com/politica/sergio-mattarella-discorso-quirinale-oggi_6prcF20yosBttdGH5N5BQQ"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Rincari 2027: pedaggi +2,1%",
+  "fatti_chiave": [
+   "Dal 1° gennaio 2027 pedaggi autostradali +2,1%",
+   "Aumenti sulle sigarette per le accise",
+   "SCARTATO: rivalutazione pensioni +3,2% (una sola fonte)"
+  ],
+  "link": [
+   "https://www.ilmessaggero.it/economia/news/sigarette_aumento_2027_pedaggi_tutti_gli_aumenti-9981067.html",
+   "https://www.fanpage.it/politica/dalle-autostrade-alle-sigarette-nel-2027-salgono-i-prezzi-tutti-i-rincari-per-gli-italiani/",
+   "https://www.lortica.it/2027/01/01/pedaggi-e-sigarette-il-2027-parte-col-botto-quello-del-portafoglio/",
+   "https://anagnia.com/2027/01/01/rincari-2027-pedaggi-su-del-21-sigarette-e-telefono-piu-cari/"
+  ],
+  "trend": "aumenti 2027 10K+ (correlata: pedaggio)"
+ },
+ {
+  "titolo": "Dazi USA sulle auto canadesi al 35%",
+  "fatti_chiave": [
+   "Gli USA alzano i dazi sulle auto canadesi dal 25 al 35% (Al Jazeera, PBS, Yahoo 1/1/2027)",
+   "SCARTATO: il 50% annunciato nel 2026 (fonti discordanti sulla percentuale in vigore)",
+   "SCARTATO: effetto sui ricambi (fonti discordanti)"
+  ],
+  "link": [
+   "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+   "https://ca.news.yahoo.com/u-hikes-canadian-auto-tariffs-162000834.html"
+  ],
+  "trend": ""
+ },
+ {
+  "titolo": "Iran, Trump: nessun attacco imminente",
+  "fatti_chiave": [
+   "Trump: 'nulla di imminente' su nuovi raid contro l'Iran",
+   "Citazione (traduzione ANSA): 'si stanno comportando male'"
+  ],
+  "link": [
+   "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_5aec8fd8-cf30-4d9c-9078-a3b3cf3990ad.html",
+   "https://en.sedaily.com/world/2027/01/01/trump-says-nothing-imminent-on-further-iran-strikes",
+   "https://alquds.com/en/posts/535132-trump-confirms-no-imminent-plans-to-launch-an-attack-on-iran"
+  ],
+  "trend": ""
+ }
+]
