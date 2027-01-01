@@ -1,0 +1,97 @@
+[
+ {
+  "notizia": 1,
+  "immagini": [
+   {
+    "file": "px4609780.mp4",
+    "tipo": "video",
+    "id": "video:4609780:24",
+    "link": "https://www.pexels.com/video/a-warehouse-at-the-havana-port-in-cuba-4609780/",
+    "descrizione": "porto dell'Avana dal mare"
+   },
+   {
+    "file": "pxf11739751.jpg",
+    "tipo": "foto",
+    "id": "foto:11739751",
+    "link": "https://www.pexels.com/photo/cojimar-bay-havana-cuba-11739751/",
+    "descrizione": "baia di Cojímar, costa dell'Avana"
+   }
+  ]
+ },
+ {
+  "notizia": 2,
+  "immagini": [
+   {
+    "file": "px13414118.mp4",
+    "tipo": "video",
+    "id": "video:13414118:30",
+    "link": "https://www.pexels.com/video/drone-footage-of-the-city-of-kiev-ukraine-13414118/",
+    "descrizione": "Kiev dall'alto (drone)"
+   },
+   {
+    "file": "px12170078.mp4",
+    "tipo": "video",
+    "id": "video:12170078:25",
+    "link": "https://www.pexels.com/video/the-city-of-kyiv-during-sunset-12170078/",
+    "descrizione": "Kiev al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": 3,
+  "immagini": [
+   {
+    "file": "px20785561.mp4",
+    "tipo": "video",
+    "id": "video:20785561:30",
+    "link": "https://www.pexels.com/video/landmark-capital-italy-park-20785561/",
+    "descrizione": "Roma dall'alto al tramonto (città del Senato)"
+   },
+   {
+    "file": "px855388.mp4",
+    "tipo": "video",
+    "id": "video:855388:25",
+    "link": "https://www.pexels.com/video/855388/",
+    "descrizione": "banconote in euro"
+   }
+  ]
+ },
+ {
+  "notizia": 4,
+  "immagini": [
+   {
+    "file": "px5969386.mp4",
+    "tipo": "video",
+    "id": "video:5969386:24",
+    "link": "https://www.pexels.com/video/close-up-shot-of-fire-on-the-gas-stove-5969386/",
+    "descrizione": "fiamma blu di un fornello a gas"
+   },
+   {
+    "file": "pxf10240936.jpg",
+    "tipo": "foto",
+    "id": "foto:10240936",
+    "link": "https://www.pexels.com/photo/electricity-pylons-on-field-at-sunset-10240936/",
+    "descrizione": "tralicci dell'elettricità al tramonto"
+   }
+  ]
+ },
+ {
+  "notizia": 5,
+  "immagini": [
+   {
+    "file": "pxf16705976.jpg",
+    "tipo": "foto",
+    "id": "foto:16705976",
+    "link": "https://www.pexels.com/photo/panoramic-view-of-taipei-at-night-taiwan-16705976/",
+    "descrizione": "Taipei di notte con il Taipei 101"
+   },
+   {
+    "file": "pxf35760879.jpg",
+    "tipo": "foto",
+    "id": "foto:35760879",
+    "link": "https://www.pexels.com/photo/majestic-coastal-cliffs-in-qingshui-cliff-taiwan-35760879/",
+    "descrizione": "scogliere di Qingshui, costa orientale di Taiwan"
+   }
+  ]
+ }
+]
